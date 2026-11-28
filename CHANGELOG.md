@@ -1,5 +1,25 @@
 # Changelog
 
+## v1.2.5
+
+### Changed
+
+- Check the latest GitHub Releases across all 105 registered repositories and mirror **9 verified published application releases** in `apps.json`, `generated/apps.public.json`, and `CATALOG.md` (checked 2026-11-29 JST). Each updated version matches its child repository's current `app.config.json`.
+- Check the 100 published slugs against the website's new split `config/tools/` directory and verify the nine updated applications' repository mappings. Preserve 105 registered apps, 100 listed, 5 unlisted, and all existing categories, lifecycle states, runtime declarations, and standalone output paths.
+- Update `VERSION`, both README release notes, and `REGISTRY_SPEC.md`. Leave dated `STATUS.md` unchanged; live health checks run in GitHub Actions.
+
+| Application | Previously registered | Published release |
+|---|---:|---:|
+| `duckdb-explorer` | 1.0.5 | 1.1.0 |
+| `pdf-organizer` | 1.5.0 | 1.6.0 |
+| `pptx-diff` | 1.0.4 | 1.0.5 |
+| `presentation-video-maker` | 1.3.3 | 2.1.0 |
+| `label-sheet-maker` | 1.1.4 | 1.3.0 |
+| `popup-face-check-in` | 1.0.7 | 1.1.0 |
+| `local-video-compressor` | 1.3.7 | 1.4.0 |
+| `media-inspector` | 1.0.6 | 1.1.0 |
+| `video-to-gif-webp` | 1.0.4 | 1.0.5 |
+
 ## v1.2.4
 
 ### Changed
