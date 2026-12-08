@@ -1,5 +1,27 @@
 # Changelog
 
+## v1.2.6
+
+### Changed
+
+- Review registered repositories pushed since the November 29 sync and mirror **11 verified published application releases** in `apps.json`, `generated/apps.public.json`, and `CATALOG.md` (checked 2026-12-08 JST). Each updated version matches its child repository's current `app.config.json`.
+- Preserve 105 registered applications, 100 listed, 5 unlisted, and existing categories, lifecycle states, runtime declarations, and standalone output paths. No application or website code is changed.
+- Update `VERSION`, both README release notes, and `REGISTRY_SPEC.md`. Leave dated `STATUS.md` unchanged; live health checks run in GitHub Actions.
+
+| Application | Previously registered | Published release |
+|---|---:|---:|
+| `parquet-viewer` | 1.0.0 | 1.1.0 |
+| `test-data-generator` | 1.1.0 | 1.3.0 |
+| `photo-re-enactor` | 1.1.4 | 1.2.0 |
+| `pdf-organizer` | 1.6.0 | 1.7.0 |
+| `label-sheet-maker` | 1.3.0 | 1.3.1 |
+| `large-print-tiler` | 1.0.3 | 1.0.4 |
+| `planner-refill-maker` | 1.4.0 | 1.4.1 |
+| `offline-web-packager` | 1.0.4 | 1.0.5 |
+| `practice-mirror` | 1.1.1 | 1.2.0 |
+| `video-contact-sheet` | 1.0.6 | 1.0.7 |
+| `video-speed-changer` | 1.1.2 | 1.1.3 |
+
 ## v1.2.5
 
 ### Changed
