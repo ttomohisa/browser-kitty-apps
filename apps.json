@@ -315,7 +315,7 @@
         "slug": "parquet-viewer"
       },
       "release": {
-        "version": "1.0.0"
+        "version": "1.1.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/html-parquet-viewer/parquet-viewer.html"
@@ -405,7 +405,7 @@
         "slug": "test-data-generator"
       },
       "release": {
-        "version": "1.1.0"
+        "version": "1.3.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-test-data-generator/"
@@ -825,7 +825,7 @@
         "slug": "photo-re-enactor"
       },
       "release": {
-        "version": "1.1.4"
+        "version": "1.2.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-photo-re-enactor/"
@@ -1095,7 +1095,7 @@
         "slug": "pdf-organizer"
       },
       "release": {
-        "version": "1.6.0"
+        "version": "1.7.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/html-pdf-organizer/"
@@ -1335,7 +1335,7 @@
         "slug": "label-sheet-maker"
       },
       "release": {
-        "version": "1.3.0"
+        "version": "1.3.1"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-label-sheet-maker/"
@@ -1365,7 +1365,7 @@
         "slug": "large-print-tiler"
       },
       "release": {
-        "version": "1.0.3"
+        "version": "1.0.4"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-large-print-tiler/"
@@ -1425,7 +1425,7 @@
         "slug": "planner-refill-maker"
       },
       "release": {
-        "version": "1.4.0"
+        "version": "1.4.1"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-planner-refill-maker/"
@@ -1913,7 +1913,7 @@
         "slug": "offline-web-packager"
       },
       "release": {
-        "version": "1.0.4"
+        "version": "1.0.5"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-offline-web-packager/"
@@ -2843,7 +2843,7 @@
         "slug": "practice-mirror"
       },
       "release": {
-        "version": "1.1.1"
+        "version": "1.2.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-practice-mirror/"
@@ -2933,7 +2933,7 @@
         "slug": "video-contact-sheet"
       },
       "release": {
-        "version": "1.0.6"
+        "version": "1.0.7"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-video-contact-sheet/"
@@ -3023,7 +3023,7 @@
         "slug": "video-speed-changer"
       },
       "release": {
-        "version": "1.1.2"
+        "version": "1.1.3"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-video-speed-changer/"

@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.5 production
+Version: 1.2.6 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.6 verified release sync
+
+v1.2.6 mirrors 11 published child-repository versions verified on 2026-12-08 (JST) against the current `app.config.json`, following a review of registered repositories pushed since the November 29 sync. The 105-app registry, 100-app Browser Kitty catalog, five unlisted entries, seven categories, existing lifecycle states, runtime policies, and public export contract remain unchanged. This is a metadata update, not an application rollout.
 
 ## v1.2.5 verified release sync
 
