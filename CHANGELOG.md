@@ -1,5 +1,55 @@
 # Changelog
 
+## v1.2.7
+
+### Changed
+
+- Checked the latest published GitHub Releases across all 105 registered repositories on 2026-12-20 (JST). The 39 newer releases below also match the corresponding child `app.config.json`; their versions are reflected in the registry, public JSON export, and catalog.
+- Kept QR Reader at [v1.0.5](https://github.com/ttomohisa/htmlapps-qr-reader/releases/tag/v1.0.5). Its default-branch config is v1.0.6, but that version has no published GitHub Release.
+- The 100 listed slugs still match the website catalog. No change to the five unlisted entries, lifecycle states, categories, runtime settings, or deployed applications.
+
+| Application | Previously registered | Published release |
+|---|---:|---:|
+| `graph-digitizer` | 1.0.2 | [1.0.3](https://github.com/ttomohisa/htmlapps-graph-digitizer/releases/tag/v1.0.3) |
+| `face-redactor` | 1.0.3 | [1.2.0](https://github.com/ttomohisa/htmlapps-face-redactor/releases/tag/v1.2.0) |
+| `file-in-image` | 1.0.4 | [1.0.5](https://github.com/ttomohisa/htmlapps-file-in-image/releases/tag/v1.0.5) |
+| `font-subsetter` | 1.0.3 | [1.0.4](https://github.com/ttomohisa/htmlapps-font-subsetter/releases/tag/v1.0.4) |
+| `image-compressor-converter` | 1.1.2 | [1.2.0](https://github.com/ttomohisa/htmlapps-image-compressor-converter/releases/tag/v1.2.0) |
+| `onefile-album` | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-onefile-album/releases/tag/v1.1.1) |
+| `photo-collage` | 1.1.1 | [1.1.2](https://github.com/ttomohisa/htmlapps-photo-collage/releases/tag/v1.1.2) |
+| `photo-privacy-inspector` | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-photo-privacy-inspector/releases/tag/v1.1.1) |
+| `pixel-animation-studio` | 1.0.6 | [1.0.7](https://github.com/ttomohisa/htmlapps-pixel-animation-studio/releases/tag/v1.0.7) |
+| `smart-image-sorter` | 1.0.6 | [1.1.0](https://github.com/ttomohisa/htmlapps-smart-image-sorter/releases/tag/v1.1.0) |
+| `document-scanner` | 1.0.4 | [1.1.0](https://github.com/ttomohisa/htmlapps-document-scanner/releases/tag/v1.1.0) |
+| `document-to-markdown` | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-document-to-markdown/releases/tag/v1.1.1) |
+| `office-image-extractor` | 1.1.1 | [1.2.0](https://github.com/ttomohisa/htmlapps-office-image-extractor/releases/tag/v1.2.0) |
+| `pdf-compare` | 1.0.4 | [1.1.0](https://github.com/ttomohisa/htmlapps-pdf-compare/releases/tag/v1.1.0) |
+| `pdf-fill-sign` | 1.0.6 | [1.1.0](https://github.com/ttomohisa/htmlapps-pdf-fill-sign/releases/tag/v1.1.0) |
+| `pdf-organizer` | 1.7.0 | [1.14.0](https://github.com/ttomohisa/html-pdf-organizer/releases/tag/v1.14.0) |
+| `pdf-pipeline-builder` | 1.1.5 | [1.1.6](https://github.com/ttomohisa/htmlapps-pdf-pipeline-builder/releases/tag/v1.1.6) |
+| `pdf-review-notes` | 1.0.5 | [1.1.0](https://github.com/ttomohisa/htmlapps-pdf-review-notes/releases/tag/v1.1.0) |
+| `pptx-diff` | 1.0.5 | [1.1.0](https://github.com/ttomohisa/htmlapps-pptx-diff/releases/tag/v1.1.0) |
+| `pptx-version-control` | 1.2.0 | [1.2.1](https://github.com/ttomohisa/htmlapps-pptx-version-control/releases/tag/v1.2.1) |
+| `presentation-remote` | 1.1.3 | [1.1.4](https://github.com/ttomohisa/htmlapps-presentation-remote/releases/tag/v1.1.4) |
+| `max-text-print` | 1.2.0 | [1.2.1](https://github.com/ttomohisa/htmlapps-max-text-print/releases/tag/v1.2.1) |
+| `device-check` | 1.0.6 | [1.1.0](https://github.com/ttomohisa/htmlapps-device-check/releases/tag/v1.1.0) |
+| `engineering-calculator` | 1.0.5 | [1.0.6](https://github.com/ttomohisa/htmlapps-engineering-calculator/releases/tag/v1.0.6) |
+| `music-cue-pad` | 1.0.3 | [1.1.0](https://github.com/ttomohisa/htmlapps-music-cue-pad/releases/tag/v1.1.0) |
+| `pass-the-phone-vote` | 1.0.5 | [1.0.6](https://github.com/ttomohisa/htmlapps-pass-the-phone-vote/releases/tag/v1.0.6) |
+| `pocket-level` | 1.2.0 | [1.3.0](https://github.com/ttomohisa/htmlapps-pocket-level/releases/tag/v1.3.0) |
+| `popup-face-check-in` | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-popup-face-check-in/releases/tag/v1.1.1) |
+| `same-spot-diff` | 1.0.7 | [1.1.0](https://github.com/ttomohisa/htmlapps-same-spot-diff/releases/tag/v1.1.0) |
+| `signal-screen` | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-signal-screen/releases/tag/v1.1.1) |
+| `tap-counter` | 1.0.4 | [1.0.5](https://github.com/ttomohisa/htmlapps-tap-counter/releases/tag/v1.0.5) |
+| `task-packing` | 1.0.5 | [1.1.0](https://github.com/ttomohisa/htmlapps-task-packing/releases/tag/v1.1.0) |
+| `temporary-links` | 1.0.5 | [1.1.0](https://github.com/ttomohisa/htmlapps-temporary-links/releases/tag/v1.1.0) |
+| `wifi-share` | 1.1.4 | [1.1.5](https://github.com/ttomohisa/htmlapps-wifi-share/releases/tag/v1.1.5) |
+| `audio-cutter-joiner` | 1.0.5 | [1.1.0](https://github.com/ttomohisa/htmlapps-audio-cutter-joiner/releases/tag/v1.1.0) |
+| `video-audio-extractor` | 1.1.0 | [1.2.0](https://github.com/ttomohisa/htmlapps-video-audio-extractor/releases/tag/v1.2.0) |
+| `video-contact-sheet` | 1.0.7 | [1.1.0](https://github.com/ttomohisa/htmlapps-video-contact-sheet/releases/tag/v1.1.0) |
+| `voice-cleaner` | 1.0.1 | [1.0.2](https://github.com/ttomohisa/htmlapps-voice-cleaner/releases/tag/v1.0.2) |
+| `reverse-clip` | 1.1.1 | [1.2.0](https://github.com/ttomohisa/htmlapps-reverse-clip/releases/tag/v1.2.0) |
+
 ## v1.2.6
 
 ### Changed

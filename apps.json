@@ -195,7 +195,7 @@
         "slug": "graph-digitizer"
       },
       "release": {
-        "version": "1.0.2"
+        "version": "1.0.3"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-graph-digitizer/"
@@ -465,7 +465,7 @@
         "slug": "face-redactor"
       },
       "release": {
-        "version": "1.0.3"
+        "version": "1.2.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-face-redactor/"
@@ -495,7 +495,7 @@
         "slug": "file-in-image"
       },
       "release": {
-        "version": "1.0.4"
+        "version": "1.0.5"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-file-in-image/"
@@ -525,7 +525,7 @@
         "slug": "font-subsetter"
       },
       "release": {
-        "version": "1.0.3"
+        "version": "1.0.4"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-font-subsetter/"
@@ -615,7 +615,7 @@
         "slug": "image-compressor-converter"
       },
       "release": {
-        "version": "1.1.2"
+        "version": "1.2.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-image-compressor-converter/"
@@ -735,7 +735,7 @@
         "slug": "onefile-album"
       },
       "release": {
-        "version": "1.1.0"
+        "version": "1.1.1"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-onefile-album/"
@@ -765,7 +765,7 @@
         "slug": "photo-collage"
       },
       "release": {
-        "version": "1.1.1"
+        "version": "1.1.2"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-photo-collage/"
@@ -795,7 +795,7 @@
         "slug": "photo-privacy-inspector"
       },
       "release": {
-        "version": "1.1.0"
+        "version": "1.1.1"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-photo-privacy-inspector/"
@@ -855,7 +855,7 @@
         "slug": "pixel-animation-studio"
       },
       "release": {
-        "version": "1.0.6"
+        "version": "1.0.7"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-pixel-animation-studio/"
@@ -885,7 +885,7 @@
         "slug": "smart-image-sorter"
       },
       "release": {
-        "version": "1.0.6"
+        "version": "1.1.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-smart-image-sorter/"
@@ -945,7 +945,7 @@
         "slug": "document-scanner"
       },
       "release": {
-        "version": "1.0.4"
+        "version": "1.1.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-document-scanner/"
@@ -975,7 +975,7 @@
         "slug": "document-to-markdown"
       },
       "release": {
-        "version": "1.1.0"
+        "version": "1.1.1"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-document-to-markdown/"
@@ -1005,7 +1005,7 @@
         "slug": "office-image-extractor"
       },
       "release": {
-        "version": "1.1.1"
+        "version": "1.2.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-office-image-extractor/"
@@ -1035,7 +1035,7 @@
         "slug": "pdf-compare"
       },
       "release": {
-        "version": "1.0.4"
+        "version": "1.1.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-pdf-compare/"
@@ -1065,7 +1065,7 @@
         "slug": "pdf-fill-sign"
       },
       "release": {
-        "version": "1.0.6"
+        "version": "1.1.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-pdf-fill-sign/"
@@ -1095,7 +1095,7 @@
         "slug": "pdf-organizer"
       },
       "release": {
-        "version": "1.7.0"
+        "version": "1.14.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/html-pdf-organizer/"
@@ -1125,7 +1125,7 @@
         "slug": "pdf-pipeline-builder"
       },
       "release": {
-        "version": "1.1.5"
+        "version": "1.1.6"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-pdf-pipeline-builder/"
@@ -1155,7 +1155,7 @@
         "slug": "pdf-review-notes"
       },
       "release": {
-        "version": "1.0.5"
+        "version": "1.1.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-pdf-review-notes/"
@@ -1215,7 +1215,7 @@
         "slug": "pptx-diff"
       },
       "release": {
-        "version": "1.0.5"
+        "version": "1.1.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-pptx-diff/"
@@ -1245,7 +1245,7 @@
         "slug": "pptx-version-control"
       },
       "release": {
-        "version": "1.2.0"
+        "version": "1.2.1"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-pptx-version-control/"
@@ -1275,7 +1275,7 @@
         "slug": "presentation-remote"
       },
       "release": {
-        "version": "1.1.3"
+        "version": "1.1.4"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-presentation-remote/"
@@ -1395,7 +1395,7 @@
         "slug": "max-text-print"
       },
       "release": {
-        "version": "1.2.0"
+        "version": "1.2.1"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-max-text-print/"
@@ -1515,7 +1515,7 @@
         "slug": "device-check"
       },
       "release": {
-        "version": "1.0.6"
+        "version": "1.1.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-device-check/"
@@ -1545,7 +1545,7 @@
         "slug": "engineering-calculator"
       },
       "release": {
-        "version": "1.0.5"
+        "version": "1.0.6"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-engineering-calculator/"
@@ -1793,7 +1793,7 @@
         "slug": "music-cue-pad"
       },
       "release": {
-        "version": "1.0.3"
+        "version": "1.1.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-music-cue-pad/"
@@ -1973,7 +1973,7 @@
         "slug": "pass-the-phone-vote"
       },
       "release": {
-        "version": "1.0.5"
+        "version": "1.0.6"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-pass-the-phone-vote/"
@@ -2003,7 +2003,7 @@
         "slug": "pocket-level"
       },
       "release": {
-        "version": "1.2.0"
+        "version": "1.3.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-pocket-level/"
@@ -2093,7 +2093,7 @@
         "slug": "popup-face-check-in"
       },
       "release": {
-        "version": "1.1.0"
+        "version": "1.1.1"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-popup-face-check-in/"
@@ -2303,7 +2303,7 @@
         "slug": "same-spot-diff"
       },
       "release": {
-        "version": "1.0.7"
+        "version": "1.1.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-same-spot-diff/"
@@ -2333,7 +2333,7 @@
         "slug": "signal-screen"
       },
       "release": {
-        "version": "1.1.0"
+        "version": "1.1.1"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-signal-screen/"
@@ -2363,7 +2363,7 @@
         "slug": "tap-counter"
       },
       "release": {
-        "version": "1.0.4"
+        "version": "1.0.5"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-tap-counter/"
@@ -2393,7 +2393,7 @@
         "slug": "task-packing"
       },
       "release": {
-        "version": "1.0.5"
+        "version": "1.1.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-task-packing/"
@@ -2423,7 +2423,7 @@
         "slug": "temporary-links"
       },
       "release": {
-        "version": "1.0.5"
+        "version": "1.1.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-temporary-links/"
@@ -2543,7 +2543,7 @@
         "slug": "wifi-share"
       },
       "release": {
-        "version": "1.1.4"
+        "version": "1.1.5"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-wifi-share/"
@@ -2633,7 +2633,7 @@
         "slug": "audio-cutter-joiner"
       },
       "release": {
-        "version": "1.0.5"
+        "version": "1.1.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-audio-cutter-joiner/"
@@ -2903,7 +2903,7 @@
         "slug": "video-audio-extractor"
       },
       "release": {
-        "version": "1.1.0"
+        "version": "1.2.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-video-audio-extractor/"
@@ -2933,7 +2933,7 @@
         "slug": "video-contact-sheet"
       },
       "release": {
-        "version": "1.0.7"
+        "version": "1.1.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-video-contact-sheet/"
@@ -3083,7 +3083,7 @@
         "slug": "voice-cleaner"
       },
       "release": {
-        "version": "1.0.1"
+        "version": "1.0.2"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-voice-cleaner/"
@@ -3143,7 +3143,7 @@
         "slug": "reverse-clip"
       },
       "release": {
-        "version": "1.1.1"
+        "version": "1.2.0"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-reverse-clip/mt/"
