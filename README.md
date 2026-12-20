@@ -4,7 +4,7 @@
 
 [![Browser Kitty](https://img.shields.io/badge/Browser%20Kitty-open-16624F?style=flat-square)](https://browser-kitty.com/)
 [![Repository health](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml/badge.svg)](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml)
-[![Registry version](https://img.shields.io/badge/registry-v1.2.7-16624F?style=flat-square)](VERSION)
+[![Registry version](https://img.shields.io/badge/registry-v1.2.8-16624F?style=flat-square)](VERSION)
 [![GitHub stars](https://img.shields.io/github/stars/ttomohisa/browser-kitty-apps?style=flat-square)](https://github.com/ttomohisa/browser-kitty-apps/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-16624F?style=flat-square)](LICENSE)
 
@@ -148,9 +148,13 @@ After changing registry data:
 | [STATUS.md](STATUS.md) | Human-readable Repository Health snapshot |
 | [CHANGELOG.md](CHANGELOG.md) | Version history |
 
+## v1.2.8
+
+Updated QR Reader to its published [v1.0.6 release](https://github.com/ttomohisa/htmlapps-qr-reader/releases/tag/v1.0.6) in the registry, public JSON, and catalog. The inventory remains at 105 apps, with 100 listed on Browser Kitty. See the [changelog](CHANGELOG.md#v128).
+
 ## v1.2.7
 
-We checked the latest published GitHub Release for all 105 registered apps on December 20, 2026. **39 apps** had a newer release, now reflected in the registry and [catalog](CATALOG.md). QR Reader remains at v1.0.5: its repository config has moved to v1.0.6, but that version has no published release. Browser Kitty still lists 100 apps; five are registered only. See the [version changes](CHANGELOG.md#v127).
+We checked the latest published GitHub Release for all 105 registered apps on December 20, 2026. **39 apps** had a newer release, now reflected in the registry and [catalog](CATALOG.md). QR Reader was kept at v1.0.5 because v1.0.6 had not yet been released. Browser Kitty still lists 100 apps; five are registered only. See the [version changes](CHANGELOG.md#v127).
 
 ## v1.2.6
 

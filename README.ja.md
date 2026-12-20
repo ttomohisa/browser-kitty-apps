@@ -4,7 +4,7 @@
 
 [![Browser Kitty](https://img.shields.io/badge/Browser%20Kitty-open-16624F?style=flat-square)](https://browser-kitty.com/)
 [![Repository health](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml/badge.svg)](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml)
-[![Registry version](https://img.shields.io/badge/registry-v1.2.7-16624F?style=flat-square)](VERSION)
+[![Registry version](https://img.shields.io/badge/registry-v1.2.8-16624F?style=flat-square)](VERSION)
 [![GitHub stars](https://img.shields.io/github/stars/ttomohisa/browser-kitty-apps?style=flat-square)](https://github.com/ttomohisa/browser-kitty-apps/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-16624F?style=flat-square)](LICENSE)
 
@@ -148,9 +148,13 @@ Registryを変更した場合は次を実行します。
 | [STATUS.md](STATUS.md) | 人間向けRepository Healthスナップショット |
 | [CHANGELOG.md](CHANGELOG.md) | Version履歴 |
 
+## v1.2.8
+
+QRコードリーダーの[公開版 v1.0.6](https://github.com/ttomohisa/htmlapps-qr-reader/releases/tag/v1.0.6)を台帳・公開用JSON・カタログに反映しました。登録105件、Browser Kitty掲載100件は変わりません。[変更履歴](CHANGELOG.md#v128)
+
 ## v1.2.7
 
-2026年12月20日に登録105アプリのGitHub Releaseを確認し、新版が公開された**39件**を台帳と[カタログ](CATALOG.md)に反映しました。QR Readerは設定上はv1.0.6ですが、公開済みの最新版はv1.0.5のため据え置きです。Browser Kittyへの掲載は100件、台帳のみの登録は5件で変わりません。[アプリ別の変更一覧](CHANGELOG.md#v127)
+2026年12月20日に登録105アプリのGitHub Releaseを確認し、新版が公開された**39件**を台帳と[カタログ](CATALOG.md)に反映しました。当時、QRコードリーダーのv1.0.6は未公開だったため、v1.0.5のままにしました。Browser Kittyへの掲載は100件、台帳のみの登録は5件で変わりません。[アプリ別の変更一覧](CHANGELOG.md#v127)
 
 ## v1.2.6
 

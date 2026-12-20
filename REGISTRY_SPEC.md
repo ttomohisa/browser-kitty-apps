@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.7 production
+Version: 1.2.8 production
 
 ## Purpose
 
@@ -57,9 +57,13 @@ Not every application must pass through every state. `browserKitty.published` re
 
 
 
+## v1.2.8 QR Reader release sync
+
+This update reflects the published [QR Reader v1.0.6](https://github.com/ttomohisa/htmlapps-qr-reader/releases/tag/v1.0.6) release. There are no changes to catalog inclusion, app lifecycle states, runtime policies, or the public export contract.
+
 ## v1.2.7 verified release sync
 
-On 2026-12-20 (JST), all 105 registered repositories were checked for their latest published GitHub Release. The 39 updated versions match the corresponding child `app.config.json`. QR Reader stays at its published v1.0.5 rather than its unreleased v1.0.6 config. All 100 published slugs match the website’s catalog; the five unlisted entries, seven categories, lifecycle states, runtime policies, and public export contract are unchanged.
+On 2026-12-20 (JST), all 105 registered repositories were checked for their latest published GitHub Release. The 39 updated versions match the corresponding child `app.config.json`. QR Reader stayed at v1.0.5 because v1.0.6 had not yet been released. All 100 published slugs match the website’s catalog; the five unlisted entries, seven categories, lifecycle states, runtime policies, and public export contract are unchanged.
 
 ## v1.2.6 verified release sync
 

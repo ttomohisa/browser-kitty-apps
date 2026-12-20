@@ -1,11 +1,17 @@
 # Changelog
 
+## v1.2.8
+
+### Changed
+
+- Update QR Reader from v1.0.5 to its published [v1.0.6 release](https://github.com/ttomohisa/htmlapps-qr-reader/releases/tag/v1.0.6) in the registry, generated public JSON, and catalog. No other application metadata or catalog entries changed.
+
 ## v1.2.7
 
 ### Changed
 
 - Checked the latest published GitHub Releases across all 105 registered repositories on 2026-12-20 (JST). The 39 newer releases below also match the corresponding child `app.config.json`; their versions are reflected in the registry, public JSON export, and catalog.
-- Kept QR Reader at [v1.0.5](https://github.com/ttomohisa/htmlapps-qr-reader/releases/tag/v1.0.5). Its default-branch config is v1.0.6, but that version has no published GitHub Release.
+- Kept QR Reader at [v1.0.5](https://github.com/ttomohisa/htmlapps-qr-reader/releases/tag/v1.0.5). The default-branch config was already v1.0.6, but that release had not yet been published.
 - The 100 listed slugs still match the website catalog. No change to the five unlisted entries, lifecycle states, categories, runtime settings, or deployed applications.
 
 | Application | Previously registered | Published release |
