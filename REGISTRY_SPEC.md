@@ -57,9 +57,9 @@ Not every application must pass through every state. `browserKitty.published` re
 
 
 
-## v1.2.8 QR Reader release sync
+## v1.2.8 verified release sync
 
-This update reflects the published [QR Reader v1.0.6](https://github.com/ttomohisa/htmlapps-qr-reader/releases/tag/v1.0.6) release. There are no changes to catalog inclusion, app lifecycle states, runtime policies, or the public export contract.
+All 105 mirrored versions match published release tags. The latest stable GitHub release, its tagged `app.config.json` and the default-branch configuration were checked together. Only `release.version` changed for 37 applications, including 36 of the 100 listed applications. Catalog inclusion, lifecycle states, runtime policy and schema remain unchanged. Browser Kitty deployment is verified separately.
 
 ## v1.2.7 verified release sync
 

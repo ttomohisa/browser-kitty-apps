@@ -150,7 +150,7 @@ After changing registry data:
 
 ## v1.2.8
 
-Updated QR Reader to its published [v1.0.6 release](https://github.com/ttomohisa/htmlapps-qr-reader/releases/tag/v1.0.6) in the registry, public JSON, and catalog. The inventory remains at 105 apps, with 100 listed on Browser Kitty. See the [changelog](CHANGELOG.md#v128).
+We checked the latest published GitHub release and the version in `app.config.json` on the release commit and default branch for all 105 registered applications. The registry now reflects **37 newer releases**. Of the 100 listed applications, 36 have updated versions in the public JSON. The other five applications remain registry-only. [Changes by app](CHANGELOG.md#v128)
 
 ## v1.2.7
 

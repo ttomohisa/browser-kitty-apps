@@ -150,7 +150,7 @@ Registryを変更した場合は次を実行します。
 
 ## v1.2.8
 
-QRコードリーダーの[公開版 v1.0.6](https://github.com/ttomohisa/htmlapps-qr-reader/releases/tag/v1.0.6)を台帳・公開用JSON・カタログに反映しました。登録105件、Browser Kitty掲載100件は変わりません。[変更履歴](CHANGELOG.md#v128)
+登録105アプリの最新の正式リリースと、リリース時点・現在の既定ブランチの `app.config.json` を照合し、**37件**の版を更新しました。掲載100件のうち36件を公開用JSONにも反映しました。台帳のみの5件を含め、掲載範囲は変わりません。[アプリ別の変更一覧](CHANGELOG.md#v128)
 
 ## v1.2.7
 
