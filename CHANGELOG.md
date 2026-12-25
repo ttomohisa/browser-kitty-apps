@@ -1,11 +1,58 @@
 # Changelog
 
+## v1.2.8
+
+### Changed
+
+- Synchronized 37 versions against the latest stable GitHub releases. The public export reflects 36 changes. The registry still contains 105 entries, with 100 listed on Browser Kitty.
+- Verified the version on each release commit and default branch. QR Reader moved from 1.0.5 to 1.0.7, including the intermediate 1.0.6 update. No lifecycle, listing or runtime policy changed.
+
+| Application | Previous | Published release | Listed |
+| --- | --- | --- | --- |
+| `best-shot-picker` | 1.0.0 | [1.1.0](https://github.com/ttomohisa/htmlapps-best-shot-picker/releases/tag/v1.1.0) | Yes |
+| `check-in-desk` | 1.0.3 | [1.1.0](https://github.com/ttomohisa/htmlapps-check-in-desk/releases/tag/v1.1.0) | Yes |
+| `data-pipeline-builder` | 1.0.3 | [1.1.0](https://github.com/ttomohisa/htmlapps-data-pipeline-builder/releases/tag/v1.1.0) | Yes |
+| `duckdb-explorer` | 1.1.0 | [1.2.2](https://github.com/ttomohisa/htmlapps-duckdb-explorer/releases/tag/v1.2.2) | Yes |
+| `handwriting-font-maker` | 1.1.0 | [1.2.0](https://github.com/ttomohisa/htmlapps-handwriting-font-maker/releases/tag/v1.2.0) | Yes |
+| `handy-convert` | 1.0.3 | [1.1.0](https://github.com/ttomohisa/htmlapps-handy-convert/releases/tag/v1.1.0) | Yes |
+| `interactive-guide-maker` | 1.0.3 | [1.1.0](https://github.com/ttomohisa/htmlapps-interactive-guide-maker/releases/tag/v1.1.0) | Yes |
+| `loan-board` | 1.0.4 | [1.1.0](https://github.com/ttomohisa/htmlapps-loan-board/releases/tag/v1.1.0) | Yes |
+| `local-form-builder` | 1.0.2 | [1.1.0](https://github.com/ttomohisa/htmlapps-local-form-builder/releases/tag/v1.1.0) | Yes |
+| `local-video-compressor` | 1.4.0 | [1.4.1](https://github.com/ttomohisa/htmlapps-video-compressor/releases/tag/v1.4.1) | Yes |
+| `mini-league-desk` | 1.1.0 | [1.2.0](https://github.com/ttomohisa/htmlapps-mini-league-desk/releases/tag/v1.2.0) | Yes |
+| `nfc-tap-log` | 1.0.3 | [1.1.0](https://github.com/ttomohisa/htmlapps-nfc-tap-log/releases/tag/v1.1.0) | Yes |
+| `offline-web-packager` | 1.0.5 | [1.0.6](https://github.com/ttomohisa/htmlapps-offline-web-packager/releases/tag/v1.0.6) | Yes |
+| `optical-file` | 1.0.4 | [1.1.0](https://github.com/ttomohisa/htmlapps-optical-file-camera/releases/tag/v1.1.0) | Yes |
+| `passage-counter` | 1.1.0 | [1.3.2](https://github.com/ttomohisa/htmlapps-passage-counter/releases/tag/v1.3.2) | Yes |
+| `pdf-organizer` | 1.14.0 | [1.15.0](https://github.com/ttomohisa/html-pdf-organizer/releases/tag/v1.15.0) | Yes |
+| `photo-collage` | 1.1.2 | [1.1.3](https://github.com/ttomohisa/htmlapps-photo-collage/releases/tag/v1.1.3) | Yes |
+| `planner-refill-maker` | 1.4.1 | [1.4.2](https://github.com/ttomohisa/htmlapps-planner-refill-maker/releases/tag/v1.4.2) | Yes |
+| `pocket-teleprompter` | 1.0.6 | [1.1.0](https://github.com/ttomohisa/htmlapps-pocket-teleprompter/releases/tag/v1.1.0) | Yes |
+| `pomodoro-timer` | 1.0.5 | [1.1.3](https://github.com/ttomohisa/htmlapps-pomodoro-timer/releases/tag/v1.1.3) | Yes |
+| `popup-face-check-in` | 1.1.1 | [1.2.0](https://github.com/ttomohisa/htmlapps-popup-face-check-in/releases/tag/v1.2.0) | Yes |
+| `pose-studio` | 2.0.0 | [2.0.1](https://github.com/ttomohisa/htmlapps-pose-studio/releases/tag/v2.0.1) | No |
+| `qr-reader` | 1.0.5 | [1.0.7](https://github.com/ttomohisa/htmlapps-qr-reader/releases/tag/v1.0.7) | Yes |
+| `queue-board` | 1.0.3 | [1.1.0](https://github.com/ttomohisa/htmlapps-queue-board/releases/tag/v1.1.0) | Yes |
+| `random-picker` | 1.1.0 | [1.2.0](https://github.com/ttomohisa/htmlapps-random-picker/releases/tag/v1.2.0) | Yes |
+| `restock-list` | 1.0.2 | [1.1.0](https://github.com/ttomohisa/htmlapps-restock-list/releases/tag/v1.1.0) | Yes |
+| `reveal-sheet` | 1.2.1 | [1.2.2](https://github.com/ttomohisa/htmlapps-reveal-sheet/releases/tag/v1.2.2) | Yes |
+| `same-spot-diff` | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-same-spot-diff/releases/tag/v1.1.1) | Yes |
+| `schema-diff` | 1.1.0 | [1.2.0](https://github.com/ttomohisa/htmlapps-schema-diff/releases/tag/v1.2.0) | Yes |
+| `signal-screen` | 1.1.1 | [1.1.2](https://github.com/ttomohisa/htmlapps-signal-screen/releases/tag/v1.1.2) | Yes |
+| `smart-image-sorter` | 1.1.0 | [1.2.0](https://github.com/ttomohisa/htmlapps-smart-image-sorter/releases/tag/v1.2.0) | Yes |
+| `task-packing` | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-task-packing/releases/tag/v1.1.1) | Yes |
+| `video-audio-extractor` | 1.2.0 | [1.2.1](https://github.com/ttomohisa/htmlapps-video-audio-extractor/releases/tag/v1.2.1) | Yes |
+| `video-face-redactor` | 1.0.4 | [1.1.0](https://github.com/ttomohisa/htmlapps-video-face-redactor/releases/tag/v1.1.0) | Yes |
+| `video-speed-changer` | 1.1.3 | [1.1.4](https://github.com/ttomohisa/htmlapps-video-speed-changer/releases/tag/v1.1.4) | Yes |
+| `web-serial-terminal` | 1.1.0 | [1.2.0](https://github.com/ttomohisa/htmlapps-web-serial-terminal/releases/tag/v1.2.0) | Yes |
+| `wireless-sensor` | 1.0.3 | [1.1.0](https://github.com/ttomohisa/htmlapps-wireless-sensor/releases/tag/v1.1.0) | Yes |
+
 ## v1.2.7
 
 ### Changed
 
 - Checked the latest published GitHub Releases across all 105 registered repositories on 2026-12-20 (JST). The 39 newer releases below also match the corresponding child `app.config.json`; their versions are reflected in the registry, public JSON export, and catalog.
-- Kept QR Reader at [v1.0.5](https://github.com/ttomohisa/htmlapps-qr-reader/releases/tag/v1.0.5). Its default-branch config is v1.0.6, but that version has no published GitHub Release.
+- Kept QR Reader at [v1.0.5](https://github.com/ttomohisa/htmlapps-qr-reader/releases/tag/v1.0.5). The default-branch config was already v1.0.6, but that release had not yet been published.
 - The 100 listed slugs still match the website catalog. No change to the five unlisted entries, lifecycle states, categories, runtime settings, or deployed applications.
 
 | Application | Previously registered | Published release |
