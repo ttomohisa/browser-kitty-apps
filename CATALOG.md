@@ -10,10 +10,10 @@
 |---|---:|
 | Published apps | 100 |
 | Categories | 7 |
-| Stable | 96 |
+| Stable | 99 |
 | Maintenance | 1 |
-| Development | 2 |
-| Release candidate | 1 |
+| Development | 0 |
+| Release candidate | 0 |
 | Fully local processing | 100 |
 
 `Fully local processing` means the registry declares `localProcessing=true` and `networkAccess=false` for the application.
@@ -69,16 +69,16 @@
 | Lossless Video Cutter | Lossless Video Cutter | 1.0.6 | stable | Fully local | WASM | [Browser Kitty](https://browser-kitty.com/tools/lossless-video-cutter/) · [App](https://ttomohisa.github.io/htmlapps-lossless-video-cutter/) · [Source](https://github.com/ttomohisa/htmlapps-lossless-video-cutter) |
 | Media Inspector | Media Inspector | 1.1.0 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/media-inspector/) · [App](https://ttomohisa.github.io/htmlapps-media-inspector/) · [Source](https://github.com/ttomohisa/htmlapps-media-inspector) |
 | One Second Montage | 1秒モンタージュ | 1.4.0 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/one-second-montage/) · [App](https://ttomohisa.github.io/htmlapps-one-second-montage/) · [Source](https://github.com/ttomohisa/htmlapps-one-second-montage) |
-| Passage Counter | 通過カウンター | 1.3.2 | development | Fully local | WASM | [Browser Kitty](https://browser-kitty.com/tools/passage-counter/) · [App](https://ttomohisa.github.io/htmlapps-passage-counter/) · [Source](https://github.com/ttomohisa/htmlapps-passage-counter) |
+| Passage Counter | 通過カウンター | 1.3.2 | stable | Fully local | WASM | [Browser Kitty](https://browser-kitty.com/tools/passage-counter/) · [App](https://ttomohisa.github.io/htmlapps-passage-counter/) · [Source](https://github.com/ttomohisa/htmlapps-passage-counter) |
 | Practice Mirror | Practice Mirror | 1.2.0 | stable | Fully local | WebCodecs | [Browser Kitty](https://browser-kitty.com/tools/practice-mirror/) · [App](https://ttomohisa.github.io/htmlapps-practice-mirror/) · [Source](https://github.com/ttomohisa/htmlapps-practice-mirror) |
-| Time Study Desk | 動画作業分析 | 1.0.1 | rc | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/time-study-desk/) · [App](https://ttomohisa.github.io/htmlapps-time-study-desk/) · [Source](https://github.com/ttomohisa/htmlapps-time-study-desk) |
+| Time Study Desk | 動画作業分析 | 1.0.2 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/time-study-desk/) · [App](https://ttomohisa.github.io/htmlapps-time-study-desk/) · [Source](https://github.com/ttomohisa/htmlapps-time-study-desk) |
 | Video Audio Extractor | 動画から音声抽出 | 1.2.1 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/video-audio-extractor/) · [App](https://ttomohisa.github.io/htmlapps-video-audio-extractor/) · [Source](https://github.com/ttomohisa/htmlapps-video-audio-extractor) |
 | Video Contact Sheet | Video Contact Sheet | 1.1.0 | stable | Fully local | WASM | [Browser Kitty](https://browser-kitty.com/tools/video-contact-sheet/) · [App](https://ttomohisa.github.io/htmlapps-video-contact-sheet/) · [Source](https://github.com/ttomohisa/htmlapps-video-contact-sheet) |
 | Video Face Redactor | 動画顔ぼかし | 1.1.0 | stable | Fully local | WASM · Worker · WebCodecs | [Browser Kitty](https://browser-kitty.com/tools/video-face-redactor/) · [App](https://ttomohisa.github.io/htmlapps-video-face-redactor/) · [Source](https://github.com/ttomohisa/htmlapps-video-face-redactor) |
 | Video Review Notes | 動画レビュー付箋 | 1.0.5 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/video-review-notes/) · [App](https://ttomohisa.github.io/htmlapps-video-review-notes/) · [Source](https://github.com/ttomohisa/htmlapps-video-review-notes) |
 | Video Speed Changer | 動画速度変更 | 1.1.4 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/video-speed-changer/) · [App](https://ttomohisa.github.io/htmlapps-video-speed-changer/) · [Source](https://github.com/ttomohisa/htmlapps-video-speed-changer) |
 | Video to GIF / WebP | 動画をGIF / WebPに変換 | 1.0.5 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/video-to-gif-webp/) · [App](https://ttomohisa.github.io/htmlapps-video-to-gif-webp/) · [Source](https://github.com/ttomohisa/htmlapps-video-to-gif-webp) |
-| Voice Cleaner | Voice Cleaner | 1.0.2 | development | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/voice-cleaner/) · [App](https://ttomohisa.github.io/htmlapps-voice-cleaner/) · [Source](https://github.com/ttomohisa/htmlapps-voice-cleaner) |
+| Voice Cleaner | Voice Cleaner | 1.0.3 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/voice-cleaner/) · [App](https://ttomohisa.github.io/htmlapps-voice-cleaner/) · [Source](https://github.com/ttomohisa/htmlapps-voice-cleaner) |
 | Pause & Tell | Pause & Tell｜動画説明差し込みエディター | 1.0.1 | stable | Fully local | WebCodecs | [Browser Kitty](https://browser-kitty.com/tools/pause-and-tell/) · [App](https://ttomohisa.github.io/htmlapps-pause-and-tell/) · [Source](https://github.com/ttomohisa/htmlapps-pause-and-tell) |
 | Reverse Clip | 動画逆再生 | 1.2.0 | stable | Fully local | WASM · Worker · COI | [Browser Kitty](https://browser-kitty.com/tools/reverse-clip/) · [App](https://ttomohisa.github.io/htmlapps-reverse-clip/mt/) · [Source](https://github.com/ttomohisa/htmlapps-reverse-clip) |
 

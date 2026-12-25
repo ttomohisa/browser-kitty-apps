@@ -2777,7 +2777,7 @@
       "repository": "ttomohisa/htmlapps-passage-counter",
       "repositoryProfile": "standard",
       "category": "video",
-      "status": "development",
+      "status": "stable",
       "browserKitty": {
         "published": true,
         "slug": "passage-counter"
@@ -2867,13 +2867,13 @@
       "repository": "ttomohisa/htmlapps-time-study-desk",
       "repositoryProfile": "standard",
       "category": "video",
-      "status": "rc",
+      "status": "stable",
       "browserKitty": {
         "published": true,
         "slug": "time-study-desk"
       },
       "release": {
-        "version": "1.0.1"
+        "version": "1.0.2"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-time-study-desk/"
@@ -3077,13 +3077,13 @@
       "repository": "ttomohisa/htmlapps-voice-cleaner",
       "repositoryProfile": "standard",
       "category": "video",
-      "status": "development",
+      "status": "stable",
       "browserKitty": {
         "published": true,
         "slug": "voice-cleaner"
       },
       "release": {
-        "version": "1.0.2"
+        "version": "1.0.3"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-voice-cleaner/"

@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.8 production
+Version: 1.2.9 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.9 individual release reviews
+
+The registry marks Time Study Desk 1.0.2, Passage Counter 1.3.2 and Voice Cleaner 1.0.3 as stable within their [documented scope](CHANGELOG.md#v129). It mirrors two new release versions. Of the 100 listed applications, 99 are stable and Parquet Viewer remains in maintenance. All 105 entries retain their existing publication flags, categories, runtime policies and schema. The readiness check continues to warn on published development and release-candidate entries.
 
 ## v1.2.8 verified release sync
 
