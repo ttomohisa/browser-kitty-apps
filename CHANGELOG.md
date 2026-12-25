@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.2.10
+
+### Verified releases on 2026-12-26 JST
+
+| Application | Previous | Published |
+| --- | --- | --- |
+| Photo Collage | 1.1.3 | [1.1.4](https://github.com/ttomohisa/htmlapps-photo-collage/releases/tag/v1.1.4) |
+| PPTX Version Control | 1.2.1 | [1.3.0](https://github.com/ttomohisa/htmlapps-pptx-version-control/releases/tag/v1.3.0) |
+
+The tagged sources, Pages builds and both downloadable HTML variants were checked against each merged pull request. The public JSON and catalog reflect the new versions for these two applications. All 100 public listings retain their previous status.
+
 ## v1.2.9
 
 ### Release reviews on 2026-12-26 JST
