@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.10 production
+Version: 1.2.11 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.11 verified release sync
+
+The [PPTX Version Control and PDF Organizer updates](CHANGELOG.md#v1211) change only their mirrored versions. Status, publication, runtime requirements and schema stay the same.
 
 ## v1.2.10 verified release sync
 

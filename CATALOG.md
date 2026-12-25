@@ -27,7 +27,7 @@
 | Office Image Extractor | Office Image Extractor | 1.2.0 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/office-image-extractor/) · [App](https://ttomohisa.github.io/htmlapps-office-image-extractor/) · [Source](https://github.com/ttomohisa/htmlapps-office-image-extractor) |
 | PDF Compare | PDF比較 | 1.1.0 | stable | Fully local | Worker | [Browser Kitty](https://browser-kitty.com/tools/pdf-compare/) · [App](https://ttomohisa.github.io/htmlapps-pdf-compare/) · [Source](https://github.com/ttomohisa/htmlapps-pdf-compare) |
 | PDF Fill & Sign | PDF記入・署名 | 1.1.0 | stable | Fully local | Worker | [Browser Kitty](https://browser-kitty.com/tools/pdf-fill-sign/) · [App](https://ttomohisa.github.io/htmlapps-pdf-fill-sign/) · [Source](https://github.com/ttomohisa/htmlapps-pdf-fill-sign) |
-| PDF Organizer | PDF Organizer | 1.15.0 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/pdf-organizer/) · [App](https://ttomohisa.github.io/html-pdf-organizer/) · [Source](https://github.com/ttomohisa/html-pdf-organizer) |
+| PDF Organizer | PDF Organizer | 1.15.1 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/pdf-organizer/) · [App](https://ttomohisa.github.io/html-pdf-organizer/) · [Source](https://github.com/ttomohisa/html-pdf-organizer) |
 | PDF Pipeline Builder | PDF Pipeline Builder | 1.1.6 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/pdf-pipeline-builder/) · [App](https://ttomohisa.github.io/htmlapps-pdf-pipeline-builder/) · [Source](https://github.com/ttomohisa/htmlapps-pdf-pipeline-builder) |
 | PDF Review Notes | PDF Review Notes | 1.1.0 | stable | Fully local | Worker | [Browser Kitty](https://browser-kitty.com/tools/pdf-review-notes/) · [App](https://ttomohisa.github.io/htmlapps-pdf-review-notes/) · [Source](https://github.com/ttomohisa/htmlapps-pdf-review-notes) |
 
@@ -36,7 +36,7 @@
 | App | 日本語名 | Version | Status | Processing | Runtime | Links |
 |---|---|---:|---|---|---|---|
 | PPTX Diff | PPTX Diff | 1.1.0 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/pptx-diff/) · [App](https://ttomohisa.github.io/htmlapps-pptx-diff/) · [Source](https://github.com/ttomohisa/htmlapps-pptx-diff) |
-| PPTX Version Control | PPTX Version Control | 1.3.0 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/pptx-version-control/) · [App](https://ttomohisa.github.io/htmlapps-pptx-version-control/) · [Source](https://github.com/ttomohisa/htmlapps-pptx-version-control) |
+| PPTX Version Control | PPTX Version Control | 1.3.1 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/pptx-version-control/) · [App](https://ttomohisa.github.io/htmlapps-pptx-version-control/) · [Source](https://github.com/ttomohisa/htmlapps-pptx-version-control) |
 | Presentation Remote | プレゼンテーションリモート | 1.1.4 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/presentation-remote/) · [App](https://ttomohisa.github.io/htmlapps-presentation-remote/) · [Source](https://github.com/ttomohisa/htmlapps-presentation-remote) |
 | Presentation Video Maker | Presentation Video Maker | 2.1.0 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/presentation-video-maker/) · [App](https://ttomohisa.github.io/htmlapps-presentation-video-maker/) · [Source](https://github.com/ttomohisa/htmlapps-presentation-video-maker) |
 
