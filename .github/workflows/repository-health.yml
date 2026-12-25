@@ -70,7 +70,7 @@ jobs:
         continue-on-error: true
         shell: pwsh
         env:
-          BROWSER_KITTY_GITHUB_TOKEN: ${{ secrets.BROWSER_KITTY_GITHUB_TOKEN }}
+          BROWSER_KITTY_GITHUB_TOKEN: ${{ secrets.BROWSER_KITTY_GITHUB_TOKEN || github.token }}
         run: ./scripts/check-repositories.ps1
 
       - name: Check repository assets and quality

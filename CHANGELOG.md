@@ -18,6 +18,10 @@
 
 The public catalog retains all 100 entries. Parquet Viewer remains in maintenance. Publication flags for all 105 repositories, the seven categories, runtime declarations and readiness rules are unchanged.
 
+### Repository inventory
+
+When the optional token is absent, the inventory step uses the read-only Actions token for the public owner listing. A shared anonymous rate limit had forced all 105 lookups into git fallback in one run. Incomplete metadata still produces a warning.
+
 ## v1.2.8
 
 ### Changed

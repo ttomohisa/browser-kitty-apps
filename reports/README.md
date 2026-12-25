@@ -8,7 +8,7 @@
 ./scripts/check-repositories.ps1
 ```
 
-Writes `reports/repository-inventory.json` with repository existence, visibility, archive state, default branch, and latest GitHub Release metadata. Public repositories work anonymously. `BROWSER_KITTY_GITHUB_TOKEN` is optional when a higher cross-repository API rate limit is needed.
+Writes `reports/repository-inventory.json` with repository existence, visibility, archive state and default branch. The workflow requests the public repository list using `BROWSER_KITTY_GITHUB_TOKEN` or, by default, the read-only Actions token. Local checks can run anonymously. Inspect the warnings for any repositories where only the git fallback succeeded. Release and version comparisons are in `repository-releases.json`.
 
 ## Repository quality
 

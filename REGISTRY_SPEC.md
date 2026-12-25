@@ -138,7 +138,7 @@ RC policy is intentionally strict about blocking failures without converting rep
 
 ### Authentication note
 
-The inventory does not rely on the built-in Actions `GITHUB_TOKEN` for child-repository reads because that token is scoped to the repository containing the workflow. Public child repositories are read anonymously by default. A dedicated `BROWSER_KITTY_GITHUB_TOKEN` secret may be configured later when the registry grows enough that anonymous API rate limits become a practical constraint.
+In Actions, the inventory step uses `BROWSER_KITTY_GITHUB_TOKEN` when configured and otherwise uses the job's read-only `github.token` for GitHub's [public repository listing](https://docs.github.com/en/rest/repos/repos#list-repositories-for-a-user). This keeps the owner lookup off the shared anonymous quota. The workflow still has only `contents: read`. It does not require access to private child repositories. Local checks can run anonymously. If the listing is unavailable, git fallback still produces a warning for incomplete metadata.
 
 
 
