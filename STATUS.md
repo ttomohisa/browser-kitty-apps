@@ -4,20 +4,20 @@
 
 > This file is generated from `reports/repository-status.json`. A committed copy is a snapshot; the GitHub Actions Job Summary is the live view.
 
-Last checked: **2026-12-25T14:34:26.8206410+00:00**
+Last checked: **2026-12-25T18:34:15.2268110+00:00**
 
 ## Overall
 
-**WARN — no blocking failures, follow-up items remain**
+**PASS — no detected issues**
 
 | Status | Apps |
 |---|---:|
-| PASS | 103 |
-| WARN | 2 |
+| PASS | 105 |
+| WARN | 0 |
 | FAIL | 0 |
 
 - Registered apps: **105**
-- Warnings: **3**
+- Warnings: **0**
 - Failures: **0**
 - Global issues: **0**
 
@@ -27,17 +27,11 @@ No blocking application failures were detected.
 
 ## Warnings by reason
 
-| Count | Reason | Code |
-|---:|---|---|
-| 2 | English screenshot missing | `screenshot_en_missing` |
-| 1 | Default / Japanese screenshot missing | `screenshot_missing` |
+No warnings detected.
 
 ## Apps needing attention
 
-| Status | App | Inventory | Quality | Pages | Release | Runtime | Issues | Reasons |
-|---|---|---|---|---|---|---|---:|---|
-| WARN | Audio to MIDI | PASS | WARN | PASS | PASS | PASS | 1 | English screenshot missing |
-| WARN | Pause & Tell | PASS | WARN | PASS | PASS | PASS | 2 | Default / Japanese screenshot missing; English screenshot missing |
+All registered applications are PASS.
 
 ## Status meanings
 
