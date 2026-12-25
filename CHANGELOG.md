@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.11
+
+On 2026-12-26 JST, the registry, public JSON and catalog moved from PPTX Version Control 1.3.0 to [1.3.1](https://github.com/ttomohisa/htmlapps-pptx-version-control/releases/tag/v1.3.1). The release improves local history storage in WebKit. No other app entry changed.
+
 ## v1.2.10
 
 ### Verified releases on 2026-12-26 JST

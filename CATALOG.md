@@ -36,7 +36,7 @@
 | App | 日本語名 | Version | Status | Processing | Runtime | Links |
 |---|---|---:|---|---|---|---|
 | PPTX Diff | PPTX Diff | 1.1.0 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/pptx-diff/) · [App](https://ttomohisa.github.io/htmlapps-pptx-diff/) · [Source](https://github.com/ttomohisa/htmlapps-pptx-diff) |
-| PPTX Version Control | PPTX Version Control | 1.3.0 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/pptx-version-control/) · [App](https://ttomohisa.github.io/htmlapps-pptx-version-control/) · [Source](https://github.com/ttomohisa/htmlapps-pptx-version-control) |
+| PPTX Version Control | PPTX Version Control | 1.3.1 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/pptx-version-control/) · [App](https://ttomohisa.github.io/htmlapps-pptx-version-control/) · [Source](https://github.com/ttomohisa/htmlapps-pptx-version-control) |
 | Presentation Remote | プレゼンテーションリモート | 1.1.4 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/presentation-remote/) · [App](https://ttomohisa.github.io/htmlapps-presentation-remote/) · [Source](https://github.com/ttomohisa/htmlapps-presentation-remote) |
 | Presentation Video Maker | Presentation Video Maker | 2.1.0 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/presentation-video-maker/) · [App](https://ttomohisa.github.io/htmlapps-presentation-video-maker/) · [Source](https://github.com/ttomohisa/htmlapps-presentation-video-maker) |
 
