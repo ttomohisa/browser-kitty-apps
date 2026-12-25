@@ -4,7 +4,7 @@
 
 [![Browser Kitty](https://img.shields.io/badge/Browser%20Kitty-open-16624F?style=flat-square)](https://browser-kitty.com/)
 [![Repository health](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml/badge.svg)](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml)
-[![Registry version](https://img.shields.io/badge/registry-v1.2.8-16624F?style=flat-square)](VERSION)
+[![Registry version](https://img.shields.io/badge/registry-v1.2.9-16624F?style=flat-square)](VERSION)
 [![GitHub stars](https://img.shields.io/github/stars/ttomohisa/browser-kitty-apps?style=flat-square)](https://github.com/ttomohisa/browser-kitty-apps/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-16624F?style=flat-square)](LICENSE)
 
@@ -43,7 +43,7 @@ Browser Kittyが役に立った場合、このRepositoryにStarを付けても�
 - Repository Health Report
 - Release Readiness Check
 
-現在の登録数は **105アプリ** です。このうち **100アプリ / 7カテゴリ** がBrowser Kittyに掲載済みで、**5アプリ** は未掲載です。掲載済み100件のうち3件はアプリ側の状態が開発中（2件）またはリリース候補（1件）です。掲載状況とアプリの安定版判定は別々に管理し、制限事項を省略しません。
+現在の登録数は **105アプリ** です。Browser Kittyに掲載している **7カテゴリ・100アプリ** のうち、99件が安定版、1件が保守中です。未掲載の5件は従来どおり台帳で管理しています。各アプリの説明には動作確認の範囲と制限を記載しています。
 
 ```text
 browser-kitty.com
@@ -147,6 +147,10 @@ Registryを変更した場合は次を実行します。
 | [CATALOG.md](CATALOG.md) | 人間向けアプリ一覧 |
 | [STATUS.md](STATUS.md) | 人間向けRepository Healthスナップショット |
 | [CHANGELOG.md](CHANGELOG.md) | Version履歴 |
+
+## v1.2.9
+
+動画作業分析 1.0.2、通過カウンター 1.3.2、Voice Cleaner 1.0.3 を個別に検証し、安定版に変更しました。動画作業分析とVoice Cleanerのバージョンを同期しました。[検証内容と未確認の範囲](CHANGELOG.md#v129)を引き続き公開しています。
 
 ## v1.2.8
 

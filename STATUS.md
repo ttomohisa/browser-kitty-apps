@@ -4,7 +4,7 @@
 
 > This file is generated from `reports/repository-status.json`. A committed copy is a snapshot; the GitHub Actions Job Summary is the live view.
 
-Last checked: **2026-12-25T18:34:15.2268110+00:00**
+Last checked: **2026-12-25T20:09:53.8638430+00:00**
 
 ## Overall
 

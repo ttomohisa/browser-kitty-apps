@@ -127,7 +127,7 @@ The export intentionally omits internal repository-profile, build-path, hosting-
 
 Public child repositories are checked anonymously where practical. Repository Inventory prefers the owner-batched GitHub REST API. If that request is unavailable or rate-limited, it falls back to `git ls-remote --symref` for each public child repository so existence and default-branch checks can continue. REST-only metadata is recorded as unavailable with a warning rather than converted into false application failures.
 
-`BROWSER_KITTY_GITHUB_TOKEN` remains optional. Configure it when complete cross-repository REST metadata is desired reliably or if anonymous API quota pressure becomes frequent; the fallback keeps core health monitoring functional without requiring a secret.
+The inventory step in Actions uses the existing `BROWSER_KITTY_GITHUB_TOKEN` override when configured. Otherwise it uses the job's read-only `github.token` for the owner listing. Local checks without a token still use anonymous access. If inventory warnings appear, inspect `authenticated`, the lookup counts and the warnings in `repository-inventory.json`. A successful git fallback can confirm the branch while leaving the archive state unknown. Confirm that a new run obtained the REST metadata before treating the warning as resolved.
 
 Do not place tokens, credentials, private Browser Kitty repository contents, or user data in this public registry.
 

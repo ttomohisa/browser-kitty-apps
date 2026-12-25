@@ -1,5 +1,27 @@
 # Changelog
 
+## v1.2.9
+
+### Release reviews on 2026-12-26 JST
+
+| Application | Previous state | Reviewed release | Scope |
+| --- | --- | --- | --- |
+| Time Study Desk | `rc`, 1.0.1 | [1.0.2](https://github.com/ttomohisa/htmlapps-time-study-desk/releases/tag/v1.0.2) | Stable for the tested desktop workflows |
+| Passage Counter | `development`, 1.3.2 | [1.3.2](https://github.com/ttomohisa/htmlapps-passage-counter/releases/tag/v1.3.2) | Stable for local passage estimates with manual review |
+| Voice Cleaner | `development`, 1.0.2 | [1.0.3](https://github.com/ttomohisa/htmlapps-voice-cleaner/releases/tag/v1.0.3) | Stable for local processing and WAV export |
+
+**Time Study Desk** combines repeated steps into one observation per cycle. The 25-row display range keeps the full results and export intact. Both HTML variants passed three-cycle measurement, saving, reopening, rejecting a mismatched video and reconnecting the original on Windows Chrome, Edge and Firefox and in macOS Playwright WebKit. Excel on Windows opened all three CSV formats in both languages. The owner accepted release within this tested scope. Physical Android and iPhone recovery (AC29), Safari, screen readers and 8 GiB files remain unverified. [QA results](https://github.com/ttomohisa/htmlapps-time-study-desk/blob/v1.0.2/docs/QA_RESULTS.md) · [Browser tests](https://github.com/ttomohisa/htmlapps-time-study-desk/actions/runs/51839726199)
+
+**Passage Counter** retains its existing release and runtime. Local video processing, manual adjustments, undo, browser storage and ZIP contents were checked. An Edge run of the downloaded HTML using a 1280 × 720 virtual camera counted continuously for 30 minutes with zero missing time reported. The three CSVs matched their ZIP entries. This exercise covers the software path only. Physical camera and phone compatibility, thermal and battery behavior, and accuracy on independently annotated real passages remain open. Review automated counts before relying on them. The existing distribution decision covers only the reviewed MediaPipe Tasks Vision 1.5.0 build. Its documented source and third-party notice uncertainties remain. [Release decision](https://github.com/ttomohisa/htmlapps-passage-counter/blob/v1.3.2/docs/release-gates.v1.3.2.json) · [Distribution record](https://github.com/ttomohisa/htmlapps-passage-counter/blob/v1.3.2/docs/MEDIAPIPE_1.5.0.md) · [Checks](https://github.com/ttomohisa/htmlapps-passage-counter/actions/runs/51833301511)
+
+**Voice Cleaner** preserves dots in the output filename. The tests exercised speech and fan-noise processing, preview, cancellation and invalid replacement, and checked the downloaded 16 kHz mono PCM WAV. Both offline formats and the published page passed in Windows Chrome, Edge and Firefox. Offline export was also tested in macOS Playwright WebKit. Input decoding and microphone access still depend on the browser. [Fix and tests](https://github.com/ttomohisa/htmlapps-voice-cleaner/pull/7) · [Build](https://github.com/ttomohisa/htmlapps-voice-cleaner/actions/runs/51835911920)
+
+The public catalog retains all 100 entries. Parquet Viewer remains in maintenance. Publication flags for all 105 repositories, the seven categories, runtime declarations and readiness rules are unchanged.
+
+### Repository inventory
+
+When the optional token is absent, the inventory step uses the read-only Actions token for the public owner listing. A shared anonymous rate limit had forced all 105 lookups into git fallback in one run. Incomplete metadata still produces a warning.
+
 ## v1.2.8
 
 ### Changed

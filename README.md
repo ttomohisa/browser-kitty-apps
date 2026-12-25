@@ -4,7 +4,7 @@
 
 [![Browser Kitty](https://img.shields.io/badge/Browser%20Kitty-open-16624F?style=flat-square)](https://browser-kitty.com/)
 [![Repository health](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml/badge.svg)](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml)
-[![Registry version](https://img.shields.io/badge/registry-v1.2.8-16624F?style=flat-square)](VERSION)
+[![Registry version](https://img.shields.io/badge/registry-v1.2.9-16624F?style=flat-square)](VERSION)
 [![GitHub stars](https://img.shields.io/github/stars/ttomohisa/browser-kitty-apps?style=flat-square)](https://github.com/ttomohisa/browser-kitty-apps/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-16624F?style=flat-square)](LICENSE)
 
@@ -43,7 +43,7 @@ The source of truth for application code is each individual app repository. This
 - consolidated health reports
 - release-readiness checks
 
-Current inventory: **105 registered applications**, including **100 listed on Browser Kitty across 7 categories** and **5 not yet listed there**. Of the 100 listed apps, two are still labeled development and one release candidate. Catalog inclusion does not itself certify stable release readiness; per-app limitations remain in effect.
+The registry contains **105 applications**. Browser Kitty lists **100 across 7 categories**, including 99 stable applications and one in maintenance. The other five remain unlisted. Each app documents its tested scope and limitations.
 
 ```text
 browser-kitty.com
@@ -147,6 +147,10 @@ After changing registry data:
 | [CATALOG.md](CATALOG.md) | Human-readable application catalog |
 | [STATUS.md](STATUS.md) | Human-readable Repository Health snapshot |
 | [CHANGELOG.md](CHANGELOG.md) | Version history |
+
+## v1.2.9
+
+Time Study Desk 1.0.2, Passage Counter 1.3.2 and Voice Cleaner 1.0.3 are now marked stable following individual release reviews. Two version numbers changed. The registry still tracks the same 105 repositories. See the [release evidence and limitations](CHANGELOG.md#v129).
 
 ## v1.2.8
 

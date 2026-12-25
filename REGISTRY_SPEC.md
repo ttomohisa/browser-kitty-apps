@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.8 production
+Version: 1.2.9 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.9 individual release reviews
+
+The registry marks Time Study Desk 1.0.2, Passage Counter 1.3.2 and Voice Cleaner 1.0.3 as stable within their [documented scope](CHANGELOG.md#v129). It mirrors two new release versions. Of the 100 listed applications, 99 are stable and Parquet Viewer remains in maintenance. All 105 entries retain their existing publication flags, categories, runtime policies and schema. The readiness check continues to warn on published development and release-candidate entries.
 
 ## v1.2.8 verified release sync
 
@@ -134,7 +138,7 @@ RC policy is intentionally strict about blocking failures without converting rep
 
 ### Authentication note
 
-The inventory does not rely on the built-in Actions `GITHUB_TOKEN` for child-repository reads because that token is scoped to the repository containing the workflow. Public child repositories are read anonymously by default. A dedicated `BROWSER_KITTY_GITHUB_TOKEN` secret may be configured later when the registry grows enough that anonymous API rate limits become a practical constraint.
+In Actions, the inventory step uses `BROWSER_KITTY_GITHUB_TOKEN` when configured and otherwise uses the job's read-only `github.token` for GitHub's [public repository listing](https://docs.github.com/en/rest/repos/repos#list-repositories-for-a-user). This keeps the owner lookup off the shared anonymous quota. The workflow still has only `contents: read`. It does not require access to private child repositories. Local checks can run anonymously. If the listing is unavailable, git fallback still produces a warning for incomplete metadata.
 
 
 
