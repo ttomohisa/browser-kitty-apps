@@ -2,7 +2,9 @@
 
 ## v1.2.11
 
-On 2026-12-26 JST, the registry, public JSON and catalog moved from PPTX Version Control 1.3.0 to [1.3.1](https://github.com/ttomohisa/htmlapps-pptx-version-control/releases/tag/v1.3.1). The release improves local history storage in WebKit. No other app entry changed.
+On 2026-12-26 JST, the registry, public JSON and catalog moved from PPTX Version Control 1.3.0 to [1.3.1](https://github.com/ttomohisa/htmlapps-pptx-version-control/releases/tag/v1.3.1). The release improves local history storage in WebKit.
+
+The site build also picked up [PDF Organizer 1.15.1](https://github.com/ttomohisa/html-pdf-organizer/releases/tag/v1.15.1), released independently during the same update. The registry mirrors that version in place of 1.15.0. Publication status and runtime settings are unchanged.
 
 ## v1.2.10
 

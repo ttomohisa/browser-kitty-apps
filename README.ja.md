@@ -150,7 +150,7 @@ Registryを変更した場合は次を実行します。
 
 ## v1.2.11
 
-WebKitでの履歴保存を改善した [PPTX Version Control 1.3.1](CHANGELOG.md#v1211) を台帳、公開用JSON、カタログに反映しました。
+WebKitでの履歴保存を改善した [PPTX Version Control 1.3.1](CHANGELOG.md#v1211) を台帳、公開用JSON、カタログに反映しました。配布サイトのビルドに取り込まれた PDF Organizer 1.15.1 の版番号も同期しました。
 
 ## v1.2.10
 

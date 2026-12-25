@@ -150,7 +150,7 @@ After changing registry data:
 
 ## v1.2.11
 
-The registry, public JSON and catalog now list [PPTX Version Control 1.3.1](CHANGELOG.md#v1211), which improves local history storage in WebKit.
+The registry, public JSON and catalog now list [PPTX Version Control 1.3.1](CHANGELOG.md#v1211), which improves local history storage in WebKit. They also reflect the PDF Organizer 1.15.1 release imported by the site build.
 
 ## v1.2.10
 
