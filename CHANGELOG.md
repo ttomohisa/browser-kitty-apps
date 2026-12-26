@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.2.13
+
+On 2026-12-26 JST, Parquet Viewer advanced from 1.1.1 to [1.1.2](https://github.com/ttomohisa/html-parquet-viewer/releases/tag/v1.1.2). The offline About panel and copied version information now show the same UTC build time. The other 104 records are unchanged.
+
 ## v1.2.12
 
 On 2026-12-26 JST, 63 published applications received patch releases covering all 122 findings from the 100-app UX review. The registry, public JSON and catalog reflect these versions. The release notes below describe the changes and checks for each app.
