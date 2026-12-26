@@ -405,7 +405,7 @@
         "slug": "test-data-generator"
       },
       "release": {
-        "version": "1.3.1"
+        "version": "1.3.2"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-test-data-generator/"
@@ -2753,7 +2753,7 @@
         "slug": "one-second-montage"
       },
       "release": {
-        "version": "1.4.1"
+        "version": "1.4.2"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-one-second-montage/"
