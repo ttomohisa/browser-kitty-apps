@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.2.14
+
+On 2026-12-26 JST, 8 applications received patch releases after testing the published builds. The other 97 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| Graph Digitizer | 1.0.4 | [1.0.5](https://github.com/ttomohisa/htmlapps-graph-digitizer/releases/tag/v1.0.5) | Keep zoom, fit and calibration controls visible after loading an image. |
+| 大判分割印刷 | 1.0.5 | [1.0.6](https://github.com/ttomohisa/htmlapps-large-print-tiler/releases/tag/v1.0.6) | Keep the dimensions and PDF actions visible after reading an image. |
+| Music Practice Kit | 1.0.5 | [1.0.6](https://github.com/ttomohisa/htmlapps-music-practice-kit/releases/tag/v1.0.6) | Keep sensitivity and volume sliders and their values in view at large text sizes. |
+| Passage Counter / 通過カウンター | 1.3.3 | [1.3.4](https://github.com/ttomohisa/htmlapps-passage-counter/releases/tag/v1.3.4) | Use a DOM canvas when worker graphics are unavailable. |
+| PDF Review Notes | 1.1.1 | [1.1.2](https://github.com/ttomohisa/htmlapps-pdf-review-notes/releases/tag/v1.1.2) | Keep the PDF replacement button visible on landscape phones and tablets. |
+| Photo Privacy Inspector | 1.1.2 | [1.1.3](https://github.com/ttomohisa/htmlapps-photo-privacy-inspector/releases/tag/v1.1.3) | Use a native button for photo selection. |
+| Random Picker | 1.2.1 | [1.2.2](https://github.com/ttomohisa/htmlapps-random-picker/releases/tag/v1.2.2) | Wrap the candidate totals onto a new line when space is tight. |
+| Same Spot Diff | 1.1.2 | [1.1.3](https://github.com/ttomohisa/htmlapps-same-spot-diff/releases/tag/v1.1.3) | Show comparison completion once in the live status area. |
+
 ## v1.2.13
 
 On 2026-12-26 JST, Parquet Viewer advanced from 1.1.1 to [1.1.2](https://github.com/ttomohisa/html-parquet-viewer/releases/tag/v1.1.2). The offline About panel and copied version information now show the same UTC build time. The other 104 records are unchanged.
