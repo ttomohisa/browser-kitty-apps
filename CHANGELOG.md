@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.16
+
+On 2026-12-26 JST, the registry was updated after verifying the following keyboard navigation fixes. The other 104 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| ラベルシート作成 | 1.3.2 | [1.3.3](https://github.com/ttomohisa/htmlapps-label-sheet-maker/releases/tag/v1.3.3) | Skip the remaining hidden image picker when tabbing through the label editor. |
+
 ## v1.2.15
 
 On 2026-12-26 JST, 6 applications received patch releases after testing the published builds. The other 99 entries are unchanged.
