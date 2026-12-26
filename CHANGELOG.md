@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.2.18
+
+On 2026-12-27 JST, the registry was updated after verifying the following keyboard navigation and video compression fixes. The other 102 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| Max Text Print | 1.2.1 | [1.2.2](https://github.com/ttomohisa/htmlapps-max-text-print/releases/tag/v1.2.2) | Keep the Print button and focus ring visible when navigating the settings with Tab. |
+| 動画逆再生 | 1.2.0 | [1.2.1](https://github.com/ttomohisa/htmlapps-reverse-clip/releases/tag/v1.2.1) | Keep both video pickers visible when returning from the preview with Shift+Tab. |
+| 動画圧縮 | 1.4.1 | [1.4.2](https://github.com/ttomohisa/htmlapps-video-compressor/releases/tag/v1.4.2) | Prevent Windows WebKit crashes during inspection and compression. Improve MP4 previews and offline input handling. |
+
 ## v1.2.17
 
 On 2026-12-26 JST, the registry was updated after verifying the following footer visibility fixes. The other 103 entries are unchanged.
