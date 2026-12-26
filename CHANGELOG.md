@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.2.17
+
+On 2026-12-26 JST, the registry was updated after verifying the following footer visibility fixes. The other 103 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| 1秒モンタージュ | 1.4.1 | [1.4.2](https://github.com/ttomohisa/htmlapps-one-second-montage/releases/tag/v1.4.2) | Show the count of added items in the desktop header. |
+| テストデータ生成 | 1.3.1 | [1.3.2](https://github.com/ttomohisa/htmlapps-test-data-generator/releases/tag/v1.3.2) | Show the applied template name in the desktop header. |
+
 ## v1.2.16
 
 On 2026-12-26 JST, the registry was updated after verifying the following keyboard navigation fixes. The other 104 entries are unchanged.
