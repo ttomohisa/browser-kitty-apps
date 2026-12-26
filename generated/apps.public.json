@@ -266,7 +266,7 @@
       "slug": "parquet-viewer",
       "category": "data",
       "status": "maintenance",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "appUrl": "https://ttomohisa.github.io/html-parquet-viewer/parquet-viewer.html",
       "repository": "ttomohisa/html-parquet-viewer",
       "repositoryUrl": "https://github.com/ttomohisa/html-parquet-viewer",

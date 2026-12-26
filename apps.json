@@ -315,7 +315,7 @@
         "slug": "parquet-viewer"
       },
       "release": {
-        "version": "1.1.1"
+        "version": "1.1.2"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/html-parquet-viewer/parquet-viewer.html"

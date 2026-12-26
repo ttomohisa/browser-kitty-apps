@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.12 production
+Version: 1.2.13 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.13 verified release sync
+
+The [Parquet Viewer patch](CHANGELOG.md#v1213) changes only its recorded version. The maintenance status, publication and runtime requirements are unchanged.
 
 ## v1.2.12 verified release sync
 
