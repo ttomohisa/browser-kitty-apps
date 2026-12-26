@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.2.19
+
+On 2026-12-27 JST, the registry was updated after verifying the following WebKit video fixes. The other 103 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| 動画逆再生 | 1.2.1 | [1.2.2](https://github.com/ttomohisa/htmlapps-reverse-clip/releases/tag/v1.2.2) | Retry an interrupted segment once if a null reference trap stops a single-thread export. |
+| 動画圧縮 | 1.4.2 | [1.4.3](https://github.com/ttomohisa/htmlapps-video-compressor/releases/tag/v1.4.3) | Recover from an early packet inspection error and use standard compression on Windows and Linux WebKit. |
+
 ## v1.2.18
 
 On 2026-12-27 JST, the registry was updated after verifying the following keyboard navigation and video compression fixes. The other 102 entries are unchanged.
