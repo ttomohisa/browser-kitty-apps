@@ -65,7 +65,7 @@
 | App | 日本語名 | Version | Status | Processing | Runtime | Links |
 |---|---|---:|---|---|---|---|
 | Audio Cutter & Joiner | 音声カット・結合 | 1.1.1 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/audio-cutter-joiner/) · [App](https://ttomohisa.github.io/htmlapps-audio-cutter-joiner/) · [Source](https://github.com/ttomohisa/htmlapps-audio-cutter-joiner) |
-| Local Video Compressor | ローカル動画圧縮 | 1.4.1 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/video-compressor/) · [App](https://ttomohisa.github.io/htmlapps-video-compressor/) · [Source](https://github.com/ttomohisa/htmlapps-video-compressor) |
+| Local Video Compressor | ローカル動画圧縮 | 1.4.2 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/video-compressor/) · [App](https://ttomohisa.github.io/htmlapps-video-compressor/) · [Source](https://github.com/ttomohisa/htmlapps-video-compressor) |
 | Lossless Video Cutter | Lossless Video Cutter | 1.0.7 | stable | Fully local | WASM | [Browser Kitty](https://browser-kitty.com/tools/lossless-video-cutter/) · [App](https://ttomohisa.github.io/htmlapps-lossless-video-cutter/) · [Source](https://github.com/ttomohisa/htmlapps-lossless-video-cutter) |
 | Media Inspector | Media Inspector | 1.1.1 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/media-inspector/) · [App](https://ttomohisa.github.io/htmlapps-media-inspector/) · [Source](https://github.com/ttomohisa/htmlapps-media-inspector) |
 | One Second Montage | 1秒モンタージュ | 1.4.2 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/one-second-montage/) · [App](https://ttomohisa.github.io/htmlapps-one-second-montage/) · [Source](https://github.com/ttomohisa/htmlapps-one-second-montage) |
@@ -80,7 +80,7 @@
 | Video to GIF / WebP | 動画をGIF / WebPに変換 | 1.0.6 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/video-to-gif-webp/) · [App](https://ttomohisa.github.io/htmlapps-video-to-gif-webp/) · [Source](https://github.com/ttomohisa/htmlapps-video-to-gif-webp) |
 | Voice Cleaner | Voice Cleaner | 1.0.4 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/voice-cleaner/) · [App](https://ttomohisa.github.io/htmlapps-voice-cleaner/) · [Source](https://github.com/ttomohisa/htmlapps-voice-cleaner) |
 | Pause & Tell | Pause & Tell｜動画説明差し込みエディター | 1.0.2 | stable | Fully local | WebCodecs | [Browser Kitty](https://browser-kitty.com/tools/pause-and-tell/) · [App](https://ttomohisa.github.io/htmlapps-pause-and-tell/) · [Source](https://github.com/ttomohisa/htmlapps-pause-and-tell) |
-| Reverse Clip | 動画逆再生 | 1.2.0 | stable | Fully local | WASM · Worker · COI | [Browser Kitty](https://browser-kitty.com/tools/reverse-clip/) · [App](https://ttomohisa.github.io/htmlapps-reverse-clip/mt/) · [Source](https://github.com/ttomohisa/htmlapps-reverse-clip) |
+| Reverse Clip | 動画逆再生 | 1.2.1 | stable | Fully local | WASM · Worker · COI | [Browser Kitty](https://browser-kitty.com/tools/reverse-clip/) · [App](https://ttomohisa.github.io/htmlapps-reverse-clip/mt/) · [Source](https://github.com/ttomohisa/htmlapps-reverse-clip) |
 
 ## Print / 印刷・用紙 (4)
 
@@ -88,7 +88,7 @@
 |---|---|---:|---|---|---|---|
 | Label Sheet Maker | ラベルシート作成 | 1.3.3 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/label-sheet-maker/) · [App](https://ttomohisa.github.io/htmlapps-label-sheet-maker/) · [Source](https://github.com/ttomohisa/htmlapps-label-sheet-maker) |
 | Large Print Tiler | 大判分割印刷 | 1.0.6 | stable | Fully local | Worker | [Browser Kitty](https://browser-kitty.com/tools/large-print-tiler/) · [App](https://ttomohisa.github.io/htmlapps-large-print-tiler/) · [Source](https://github.com/ttomohisa/htmlapps-large-print-tiler) |
-| Max Text Print | Max Text Print | 1.2.1 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/max-text-print/) · [App](https://ttomohisa.github.io/htmlapps-max-text-print/) · [Source](https://github.com/ttomohisa/htmlapps-max-text-print) |
+| Max Text Print | Max Text Print | 1.2.2 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/max-text-print/) · [App](https://ttomohisa.github.io/htmlapps-max-text-print/) · [Source](https://github.com/ttomohisa/htmlapps-max-text-print) |
 | Planner Refill Maker | システム手帳リフィルメーカー | 1.4.2 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/planner-refill-maker/) · [App](https://ttomohisa.github.io/htmlapps-planner-refill-maker/) · [Source](https://github.com/ttomohisa/htmlapps-planner-refill-maker) |
 
 ## Image / 画像 (15)
