@@ -1,5 +1,75 @@
 # Changelog
 
+## v1.2.12
+
+On 2026-12-26 JST, 63 published applications received patch releases covering all 122 findings from the 100-app UX review. The registry, public JSON and catalog reflect these versions. The release notes below describe the changes and checks for each app.
+
+| App | Previous | Release | Findings |
+| --- | --- | --- | ---: |
+| Archive Explorer | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-archive-explorer/releases/tag/v1.1.1) | 4 |
+| Arrow Viewer | 1.0.3 | [1.0.4](https://github.com/ttomohisa/htmlapps-arrow-viewer/releases/tag/v1.0.4) | 3 |
+| 音声カット・結合 | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-audio-cutter-joiner/releases/tag/v1.1.1) | 1 |
+| Avro Viewer | 1.0.2 | [1.0.3](https://github.com/ttomohisa/htmlapps-avro-viewer/releases/tag/v1.0.3) | 4 |
+| ベストショット選び | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-best-shot-picker/releases/tag/v1.1.1) | 1 |
+| データ変換パイプライン | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-data-pipeline-builder/releases/tag/v1.1.1) | 3 |
+| DBF Viewer | 1.0.2 | [1.0.3](https://github.com/ttomohisa/htmlapps-dbf-viewer/releases/tag/v1.0.3) | 4 |
+| Developer Toolbox | 1.1.5 | [1.1.6](https://github.com/ttomohisa/htmlapps-developer-toolbox/releases/tag/v1.1.6) | 1 |
+| 提出PDFスキャナー | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-document-scanner/releases/tag/v1.1.1) | 2 |
+| Engineering Calculator | 1.0.6 | [1.0.7](https://github.com/ttomohisa/htmlapps-engineering-calculator/releases/tag/v1.0.7) | 1 |
+| 顔ぼかし | 1.2.0 | [1.2.1](https://github.com/ttomohisa/htmlapps-face-redactor/releases/tag/v1.2.1) | 1 |
+| FFmpeg Filter Builder | 1.2.4 | [1.2.5](https://github.com/ttomohisa/htmlapps-ffmpeg-filter-builder/releases/tag/v1.2.5) | 3 |
+| 画像にファイルを埋め込む | 1.0.5 | [1.0.6](https://github.com/ttomohisa/htmlapps-file-in-image/releases/tag/v1.0.6) | 1 |
+| フォント軽量化 | 1.0.4 | [1.0.5](https://github.com/ttomohisa/htmlapps-font-subsetter/releases/tag/v1.0.5) | 3 |
+| Frame Animator | 1.0.6 | [1.0.7](https://github.com/ttomohisa/htmlapps-frame-animator/releases/tag/v1.0.7) | 1 |
+| Graph Digitizer | 1.0.3 | [1.0.4](https://github.com/ttomohisa/htmlapps-graph-digitizer/releases/tag/v1.0.4) | 1 |
+| 画像圧縮・変換 | 1.2.0 | [1.2.1](https://github.com/ttomohisa/htmlapps-image-compressor-converter/releases/tag/v1.2.1) | 4 |
+| 画像カウンター | 1.0.4 | [1.0.5](https://github.com/ttomohisa/htmlapps-image-counter/releases/tag/v1.0.5) | 2 |
+| 画像処理パイプライン | 1.0.3 | [1.0.4](https://github.com/ttomohisa/htmlapps-image-pipeline-builder/releases/tag/v1.0.4) | 4 |
+| インタラクティブ手順書 | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-interactive-guide-maker/releases/tag/v1.1.1) | 1 |
+| JSON / YAML / CSV Viewer | 1.0.7 | [1.0.8](https://github.com/ttomohisa/htmlapps-json-yaml-csv-viewer/releases/tag/v1.0.8) | 1 |
+| JSONL Viewer | 1.0.3 | [1.0.4](https://github.com/ttomohisa/htmlapps-jsonl-viewer/releases/tag/v1.0.4) | 2 |
+| ラベルシート作成 | 1.3.1 | [1.3.2](https://github.com/ttomohisa/htmlapps-label-sheet-maker/releases/tag/v1.3.2) | 2 |
+| 大判分割印刷 | 1.0.4 | [1.0.5](https://github.com/ttomohisa/htmlapps-large-print-tiler/releases/tag/v1.0.5) | 1 |
+| 無劣化動画カッター | 1.0.6 | [1.0.7](https://github.com/ttomohisa/htmlapps-lossless-video-cutter/releases/tag/v1.0.7) | 3 |
+| Markdown Preview Lab | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-markdown-preview-lab/releases/tag/v1.1.1) | 1 |
+| Media Inspector | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-media-inspector/releases/tag/v1.1.1) | 1 |
+| Music Practice Kit | 1.0.4 | [1.0.5](https://github.com/ttomohisa/htmlapps-music-practice-kit/releases/tag/v1.0.5) | 2 |
+| NFC Tap Log | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-nfc-tap-log/releases/tag/v1.1.1) | 1 |
+| Office Privacy Inspector | 1.2.0 | [1.2.1](https://github.com/ttomohisa/htmlapps-office-privacy-inspector/releases/tag/v1.2.1) | 2 |
+| Offline Web Packager | 1.0.6 | [1.0.7](https://github.com/ttomohisa/htmlapps-offline-web-packager/releases/tag/v1.0.7) | 1 |
+| 1秒モンタージュ | 1.4.0 | [1.4.1](https://github.com/ttomohisa/htmlapps-one-second-montage/releases/tag/v1.4.1) | 3 |
+| OneFile Album | 1.1.1 | [1.1.2](https://github.com/ttomohisa/htmlapps-onefile-album/releases/tag/v1.1.2) | 3 |
+| ORC Viewer | 1.0.2 | [1.0.3](https://github.com/ttomohisa/htmlapps-orc-viewer/releases/tag/v1.0.3) | 4 |
+| Parquet Viewer | 1.1.0 | [1.1.1](https://github.com/ttomohisa/html-parquet-viewer/releases/tag/v1.1.1) | 2 |
+| Passage Counter / 通過カウンター | 1.3.2 | [1.3.3](https://github.com/ttomohisa/htmlapps-passage-counter/releases/tag/v1.3.3) | 3 |
+| Pause & Tell｜動画説明差し込みエディター | 1.0.1 | [1.0.2](https://github.com/ttomohisa/htmlapps-pause-and-tell/releases/tag/v1.0.2) | 2 |
+| PDF Compare | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-pdf-compare/releases/tag/v1.1.1) | 2 |
+| PDF記入・署名 | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-pdf-fill-sign/releases/tag/v1.1.1) | 1 |
+| PDF Organizer | 1.15.1 | [1.15.2](https://github.com/ttomohisa/html-pdf-organizer/releases/tag/v1.15.2) | 4 |
+| PDF Pipeline Builder | 1.1.6 | [1.1.7](https://github.com/ttomohisa/htmlapps-pdf-pipeline-builder/releases/tag/v1.1.7) | 3 |
+| PDF Review Notes | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-pdf-review-notes/releases/tag/v1.1.1) | 1 |
+| 写真コラージュ | 1.1.4 | [1.1.5](https://github.com/ttomohisa/htmlapps-photo-collage/releases/tag/v1.1.5) | 1 |
+| Photo Privacy Inspector | 1.1.1 | [1.1.2](https://github.com/ttomohisa/htmlapps-photo-privacy-inspector/releases/tag/v1.1.2) | 1 |
+| Pocket Teleprompter | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-pocket-teleprompter/releases/tag/v1.1.1) | 1 |
+| Pomodoro Timer | 1.1.3 | [1.1.4](https://github.com/ttomohisa/htmlapps-pomodoro-timer/releases/tag/v1.1.4) | 1 |
+| Pop-up Face Check-in | 1.2.0 | [1.2.1](https://github.com/ttomohisa/htmlapps-popup-face-check-in/releases/tag/v1.2.1) | 1 |
+| PPTX Diff | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-pptx-diff/releases/tag/v1.1.1) | 1 |
+| Practice Mirror | 1.2.0 | [1.2.1](https://github.com/ttomohisa/htmlapps-practice-mirror/releases/tag/v1.2.1) | 1 |
+| Random Picker | 1.2.0 | [1.2.1](https://github.com/ttomohisa/htmlapps-random-picker/releases/tag/v1.2.1) | 3 |
+| Restock List | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-restock-list/releases/tag/v1.1.1) | 1 |
+| Same Spot Diff | 1.1.1 | [1.1.2](https://github.com/ttomohisa/htmlapps-same-spot-diff/releases/tag/v1.1.2) | 2 |
+| Smart Image Sorter | 1.2.0 | [1.2.1](https://github.com/ttomohisa/htmlapps-smart-image-sorter/releases/tag/v1.2.1) | 2 |
+| SQLite Explorer | 1.1.3 | [1.1.4](https://github.com/ttomohisa/htmlapps-sqlite-explorer/releases/tag/v1.1.4) | 1 |
+| Task Packing | 1.1.1 | [1.1.2](https://github.com/ttomohisa/htmlapps-task-packing/releases/tag/v1.1.2) | 2 |
+| テストデータ生成 | 1.3.0 | [1.3.1](https://github.com/ttomohisa/htmlapps-test-data-generator/releases/tag/v1.3.1) | 3 |
+| Text Inspector | 1.0.6 | [1.0.7](https://github.com/ttomohisa/htmlapps-text-inspector/releases/tag/v1.0.7) | 2 |
+| 動画作業分析 | 1.0.2 | [1.0.3](https://github.com/ttomohisa/htmlapps-time-study-desk/releases/tag/v1.0.3) | 1 |
+| 動画から音声抽出 | 1.2.1 | [1.2.2](https://github.com/ttomohisa/htmlapps-video-audio-extractor/releases/tag/v1.2.2) | 1 |
+| 動画コンタクトシート | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-video-contact-sheet/releases/tag/v1.1.1) | 1 |
+| 動画顔ぼかし | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-video-face-redactor/releases/tag/v1.1.1) | 1 |
+| 動画速度変更 | 1.1.4 | [1.1.5](https://github.com/ttomohisa/htmlapps-video-speed-changer/releases/tag/v1.1.5) | 3 |
+| 動画→GIF / WebP | 1.0.5 | [1.0.6](https://github.com/ttomohisa/htmlapps-video-to-gif-webp/releases/tag/v1.0.6) | 2 |
+
 ## v1.2.11
 
 On 2026-12-26 JST, the registry, public JSON and catalog moved from PPTX Version Control 1.3.0 to [1.3.1](https://github.com/ttomohisa/htmlapps-pptx-version-control/releases/tag/v1.3.1). The release improves local history storage in WebKit.
