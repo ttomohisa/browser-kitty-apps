@@ -86,7 +86,7 @@
 
 | App | 日本語名 | Version | Status | Processing | Runtime | Links |
 |---|---|---:|---|---|---|---|
-| Label Sheet Maker | ラベルシート作成 | 1.3.2 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/label-sheet-maker/) · [App](https://ttomohisa.github.io/htmlapps-label-sheet-maker/) · [Source](https://github.com/ttomohisa/htmlapps-label-sheet-maker) |
+| Label Sheet Maker | ラベルシート作成 | 1.3.3 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/label-sheet-maker/) · [App](https://ttomohisa.github.io/htmlapps-label-sheet-maker/) · [Source](https://github.com/ttomohisa/htmlapps-label-sheet-maker) |
 | Large Print Tiler | 大判分割印刷 | 1.0.6 | stable | Fully local | Worker | [Browser Kitty](https://browser-kitty.com/tools/large-print-tiler/) · [App](https://ttomohisa.github.io/htmlapps-large-print-tiler/) · [Source](https://github.com/ttomohisa/htmlapps-large-print-tiler) |
 | Max Text Print | Max Text Print | 1.2.1 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/max-text-print/) · [App](https://ttomohisa.github.io/htmlapps-max-text-print/) · [Source](https://github.com/ttomohisa/htmlapps-max-text-print) |
 | Planner Refill Maker | システム手帳リフィルメーカー | 1.4.2 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/planner-refill-maker/) · [App](https://ttomohisa.github.io/htmlapps-planner-refill-maker/) · [Source](https://github.com/ttomohisa/htmlapps-planner-refill-maker) |
