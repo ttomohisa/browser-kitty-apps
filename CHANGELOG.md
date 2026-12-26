@@ -1,5 +1,18 @@
 # Changelog
 
+## v1.2.15
+
+On 2026-12-26 JST, 6 applications received patch releases after testing the published builds. The other 99 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| フォント軽量化 | 1.0.5 | [1.0.6](https://github.com/ttomohisa/htmlapps-font-subsetter/releases/tag/v1.0.6) | Show the font count in the header after import. |
+| インタラクティブ手順書 | 1.1.1 | [1.1.2](https://github.com/ttomohisa/htmlapps-interactive-guide-maker/releases/tag/v1.1.2) | Show the new guide confirmation in the header. |
+| ローカルフォーム作成 | 1.1.0 | [1.1.1](https://github.com/ttomohisa/htmlapps-local-form-builder/releases/tag/v1.1.1) | Show the field confirmation in the header. |
+| NFC Tap Log | 1.1.1 | [1.1.2](https://github.com/ttomohisa/htmlapps-nfc-tap-log/releases/tag/v1.1.2) | Confirm tag creation in the header and shorten the timing hints so the record note stays clear of the mobile record button. |
+| Random Picker | 1.2.2 | [1.2.3](https://github.com/ttomohisa/htmlapps-random-picker/releases/tag/v1.2.3) | Show the sample confirmation and Undo in the header. |
+| Voice Cleaner | 1.0.3 | [1.0.4](https://github.com/ttomohisa/htmlapps-voice-cleaner/releases/tag/v1.0.4) | Show audio load status in the header so the recording button stays reachable after rotation. |
+
 ## v1.2.14
 
 On 2026-12-26 JST, 8 applications received patch releases after testing the published builds. The other 97 entries are unchanged.

@@ -525,7 +525,7 @@
         "slug": "font-subsetter"
       },
       "release": {
-        "version": "1.0.5"
+        "version": "1.0.6"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-font-subsetter/"
@@ -1643,7 +1643,7 @@
         "slug": "interactive-guide-maker"
       },
       "release": {
-        "version": "1.1.1"
+        "version": "1.1.2"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-interactive-guide-maker/"
@@ -1703,7 +1703,7 @@
         "slug": "local-form-builder"
       },
       "release": {
-        "version": "1.1.0"
+        "version": "1.1.1"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-local-form-builder/"
@@ -1853,7 +1853,7 @@
         "slug": "nfc-tap-log"
       },
       "release": {
-        "version": "1.1.1"
+        "version": "1.1.2"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-nfc-tap-log/"
@@ -2213,7 +2213,7 @@
         "slug": "random-picker"
       },
       "release": {
-        "version": "1.2.2"
+        "version": "1.2.3"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-random-picker/"
@@ -3083,7 +3083,7 @@
         "slug": "voice-cleaner"
       },
       "release": {
-        "version": "1.0.3"
+        "version": "1.0.4"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-voice-cleaner/"
