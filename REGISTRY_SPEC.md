@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.31 production
+Version: 1.2.32 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.32 verified release sync
+
+The [release list](CHANGELOG.md#v1232) records the verified versions of Video Face Redactor and Video Speed Changer. Publication status, runtime requirements, schema and release channels are unchanged.
 
 ## v1.2.31 verified release sync
 
