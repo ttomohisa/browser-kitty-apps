@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.32 production
+Version: 1.2.33 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.33 verified release sync
+
+The [release list](CHANGELOG.md#v1233) records Time Brush v1.1.0. Publication status, runtime requirements, schema and release channels are unchanged.
 
 ## v1.2.32 verified release sync
 
