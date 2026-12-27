@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.27 production
+Version: 1.2.28 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.28 verified release sync
+
+The [release list](CHANGELOG.md#v1228) records the verified version of Markdown Preview Lab. Publication status, runtime requirements, schema and release channels are unchanged.
 
 ## v1.2.27 verified release sync
 
