@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.24
+
+On 2026-12-27 JST, the registry was updated after verifying the named selection group in Reverse Clip. The other 105 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| 動画逆再生 | 1.2.4 | [1.2.5](https://github.com/ttomohisa/htmlapps-reverse-clip/releases/tag/v1.2.5) | Group trim controls under the visible Selection title in both languages. |
+
 ## v1.2.23
 
 On 2026-12-27 JST, the registry was updated after verifying the accessibility fixes in Max Text Print and Reverse Clip and the retry and save changes in Video Compressor. The other 103 entries are unchanged.

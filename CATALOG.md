@@ -81,7 +81,7 @@
 | Video to GIF / WebP | 動画をGIF / WebPに変換 | 1.0.6 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/video-to-gif-webp/) · [App](https://ttomohisa.github.io/htmlapps-video-to-gif-webp/) · [Source](https://github.com/ttomohisa/htmlapps-video-to-gif-webp) |
 | Voice Cleaner | Voice Cleaner | 1.0.4 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/voice-cleaner/) · [App](https://ttomohisa.github.io/htmlapps-voice-cleaner/) · [Source](https://github.com/ttomohisa/htmlapps-voice-cleaner) |
 | Pause & Tell | Pause & Tell｜動画説明差し込みエディター | 1.0.2 | stable | Fully local | WebCodecs | [Browser Kitty](https://browser-kitty.com/tools/pause-and-tell/) · [App](https://ttomohisa.github.io/htmlapps-pause-and-tell/) · [Source](https://github.com/ttomohisa/htmlapps-pause-and-tell) |
-| Reverse Clip | 動画逆再生 | 1.2.4 | stable | Fully local | WASM · Worker · COI | [Browser Kitty](https://browser-kitty.com/tools/reverse-clip/) · [App](https://ttomohisa.github.io/htmlapps-reverse-clip/mt/) · [Source](https://github.com/ttomohisa/htmlapps-reverse-clip) |
+| Reverse Clip | 動画逆再生 | 1.2.5 | stable | Fully local | WASM · Worker · COI | [Browser Kitty](https://browser-kitty.com/tools/reverse-clip/) · [App](https://ttomohisa.github.io/htmlapps-reverse-clip/mt/) · [Source](https://github.com/ttomohisa/htmlapps-reverse-clip) |
 
 ## Print / 印刷・用紙 (4)
 
