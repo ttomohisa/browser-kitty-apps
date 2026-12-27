@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.2.23
+
+On 2026-12-27 JST, the registry was updated after verifying the accessibility fixes in Max Text Print and Reverse Clip and the retry and save changes in Video Compressor. The other 103 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| Max Text Print | 1.2.2 | [1.2.3](https://github.com/ttomohisa/htmlapps-max-text-print/releases/tag/v1.2.3) | Include the introduction and local processing notice in the main landmark. |
+| 動画逆再生 | 1.2.3 | [1.2.4](https://github.com/ttomohisa/htmlapps-reverse-clip/releases/tag/v1.2.4) | Omit empty picker headings on narrow and short touch screens. |
+| 動画圧縮 | 1.4.4 | [1.4.5](https://github.com/ttomohisa/htmlapps-video-compressor/releases/tag/v1.4.5) | Offer a manual retry after repeated compression interruptions and give each save request a separate temporary URL. |
+
 ## v1.2.22
 
 Added [Time Brush (そこだけ巻き戻し)](https://browser-kitty.com/tools/time-brush/) to the video category on 2026-12-27 JST. [Version 1.0.0](https://github.com/ttomohisa/htmlapps-time-brush/releases/tag/v1.0.0) combines different moments from one video into a PNG. The app runs locally and uses the browser’s video decoder. Supported formats vary by device.

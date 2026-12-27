@@ -1395,7 +1395,7 @@
         "slug": "max-text-print"
       },
       "release": {
-        "version": "1.2.2"
+        "version": "1.2.3"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-max-text-print/"
@@ -2663,7 +2663,7 @@
         "slug": "video-compressor"
       },
       "release": {
-        "version": "1.4.4"
+        "version": "1.4.5"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-video-compressor/"
@@ -3173,7 +3173,7 @@
         "slug": "reverse-clip"
       },
       "release": {
-        "version": "1.2.3"
+        "version": "1.2.4"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-reverse-clip/mt/"
