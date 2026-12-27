@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2.22
+
+Added [Time Brush (そこだけ巻き戻し)](https://browser-kitty.com/tools/time-brush/) to the video category on 2026-12-27 JST. [Version 1.0.0](https://github.com/ttomohisa/htmlapps-time-brush/releases/tag/v1.0.0) combines different moments from one video into a PNG. The app runs locally and uses the browser’s video decoder. Supported formats vary by device.
+
+The registry now tracks 106 applications, including 101 listed on Browser Kitty. The other 105 app records are unchanged.
+
 ## v1.2.21
 
 On 2026-12-27 JST, the registry was updated after verifying the Reverse Clip fix for an interrupted offline audio export. The other 104 entries are unchanged.
