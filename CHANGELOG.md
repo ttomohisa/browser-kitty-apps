@@ -1,5 +1,19 @@
 # Changelog
 
+## v1.2.26
+
+On 2026-12-28 JST, the registry was updated to reflect 7 verified releases. The other 99 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| PDF Pipeline Builder | 1.1.8 | [1.1.9](https://github.com/ttomohisa/htmlapps-pdf-pipeline-builder/releases/tag/v1.1.9) | Stack the starter graph and three-file sample when the side panels leave a narrow canvas. Connection handles are farther apart. Imported pipelines retain their positions. When the side panels leave little room, the minimap starts closed. You can show it with the toolbar button. |
+| フォント軽量化 | 1.0.7 | [1.0.8](https://github.com/ttomohisa/htmlapps-font-subsetter/releases/tag/v1.0.8) | Keep all four font list and batch selection button labels visible and available to assistive technology on small screens. |
+| 動画顔ぼかし | 1.1.1 | [1.1.2](https://github.com/ttomohisa/htmlapps-video-face-redactor/releases/tag/v1.1.2) | Check the new video before switching. If loading fails, keep the previous video, masks, deletion history and last export available. |
+| 手書きフォントメーカー | 1.2.0 | [1.2.1](https://github.com/ttomohisa/htmlapps-handwriting-font-maker/releases/tag/v1.2.1) | Preserve the elapsed time of each stroke point when restoring an autosave or opening an editable backup. Older drawings with no recorded times still load without adding timestamps. |
+| 画像にファイルを埋め込む | 1.0.6 | [1.0.7](https://github.com/ttomohisa/htmlapps-file-in-image/releases/tag/v1.0.7) | Keep the Clear selection button visible below the sticky header when moving backward with the keyboard. |
+| 画像処理パイプライン | 1.0.5 | [1.0.6](https://github.com/ttomohisa/htmlapps-image-pipeline-builder/releases/tag/v1.0.6) | Keep the connection targets easy to press when zoomed out. Saved steps and node positions stay unchanged. |
+| 顔ぼかし | 1.2.1 | [1.2.2](https://github.com/ttomohisa/htmlapps-face-redactor/releases/tag/v1.2.2) | When another image or video cannot be opened, the current source, masks and edit history stay available. Confirm before replacing manual edits. |
+
 ## v1.2.25
 
 On 2026-12-28 JST, the registry was updated to reflect 65 verified releases. The other 41 entries are unchanged.

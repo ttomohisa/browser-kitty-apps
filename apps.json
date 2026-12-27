@@ -465,7 +465,7 @@
         "slug": "face-redactor"
       },
       "release": {
-        "version": "1.2.1"
+        "version": "1.2.2"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-face-redactor/"
@@ -495,7 +495,7 @@
         "slug": "file-in-image"
       },
       "release": {
-        "version": "1.0.6"
+        "version": "1.0.7"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-file-in-image/"
@@ -525,7 +525,7 @@
         "slug": "font-subsetter"
       },
       "release": {
-        "version": "1.0.7"
+        "version": "1.0.8"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-font-subsetter/"
@@ -585,7 +585,7 @@
         "slug": "handwriting-font-maker"
       },
       "release": {
-        "version": "1.2.0"
+        "version": "1.2.1"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-handwriting-font-maker/"
@@ -705,7 +705,7 @@
         "slug": "image-pipeline-builder"
       },
       "release": {
-        "version": "1.0.5"
+        "version": "1.0.6"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-image-pipeline-builder/"
@@ -1125,7 +1125,7 @@
         "slug": "pdf-pipeline-builder"
       },
       "release": {
-        "version": "1.1.8"
+        "version": "1.1.9"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-pdf-pipeline-builder/"
@@ -2993,7 +2993,7 @@
         "slug": "video-face-redactor"
       },
       "release": {
-        "version": "1.1.1"
+        "version": "1.1.2"
       },
       "pages": {
         "url": "https://ttomohisa.github.io/htmlapps-video-face-redactor/"
