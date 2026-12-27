@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2.34
+
+Added [Dual Video Player (動画を並べて再生)](https://browser-kitty.com/tools/dual-video-player/) to the video category on 2026-12-28 JST. [Version 1.0.1](https://github.com/ttomohisa/htmlapps-dual-video-player/releases/tag/v1.0.1) plays two local videos together. Its offline HTML includes a kickflip and an ollie with slow-motion replays of the footwork.
+
+The registry now tracks 107 applications, including 102 listed on Browser Kitty. The other 106 app records are unchanged.
+
 ## v1.2.33
 
 On 2026-12-28 JST, the registry was updated to include Time Brush v1.1.0. The other 105 entries are unchanged.
