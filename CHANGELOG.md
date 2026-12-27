@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.29
+
+On 2026-12-28 JST, the registry was updated to include Video Speed Changer v1.1.7. The other 105 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| 動画速度変更 | 1.1.6 | [1.1.7](https://github.com/ttomohisa/htmlapps-video-speed-changer/releases/tag/v1.1.7) | Fixed a problem that could prevent the saved standard HTML from converting a video even after the user selected it again. |
+
 ## v1.2.28
 
 On 2026-12-28 JST, the registry was updated to include Markdown Preview Lab v1.1.3. The other 105 entries are unchanged.
