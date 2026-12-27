@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.2.32
+
+On 2026-12-28 JST, the registry was updated to include Video Face Redactor v1.1.3 and Video Speed Changer v1.1.8. The other 104 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| 動画速度変更 | 1.1.7 | [1.1.8](https://github.com/ttomohisa/htmlapps-video-speed-changer/releases/tag/v1.1.8) | When the multi-thread build is unavailable, the explanation and link to the standard build now appear in a status message that assistive technology can identify. |
+| 動画顔ぼかし | 1.1.2 | [1.1.3](https://github.com/ttomohisa/htmlapps-video-face-redactor/releases/tag/v1.1.3) | The review progress bar now has an accessible name that includes the number of reviewed scenes. The count still updates as you mark scenes as reviewed. |
+
 ## v1.2.31
 
 On 2026-12-28 JST, the registry was updated to include Markdown Preview Lab v1.1.5. The other 105 entries are unchanged.
