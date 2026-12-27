@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.32 production
+Version: 1.2.33 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.33 catalog addition
+
+[Dual Video Player](CHANGELOG.md#v1233) joins the video category as a stable application. It uses the browser’s built-in video playback and runs offline as a single HTML file. The registry and public export use the existing schema.
 
 ## v1.2.32 verified release sync
 

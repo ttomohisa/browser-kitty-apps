@@ -150,6 +150,28 @@
       }
     },
     {
+      "id": "dual-video-player",
+      "name": "Dual Video Player",
+      "nameJa": "動画を並べて再生",
+      "slug": "dual-video-player",
+      "category": "video",
+      "status": "stable",
+      "version": "1.0.1",
+      "appUrl": "https://ttomohisa.github.io/htmlapps-dual-video-player/",
+      "repository": "ttomohisa/htmlapps-dual-video-player",
+      "repositoryUrl": "https://github.com/ttomohisa/htmlapps-dual-video-player",
+      "runtime": {
+        "localProcessing": true,
+        "networkAccess": false,
+        "standalone": true,
+        "crossOriginIsolated": false,
+        "requiresWasm": false,
+        "requiresWorker": false,
+        "requiresWebGPU": false,
+        "requiresWebCodecs": false
+      }
+    },
+    {
       "id": "duckdb-explorer",
       "name": "DuckDB Explorer",
       "nameJa": "DuckDB Explorer",

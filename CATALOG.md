@@ -8,13 +8,13 @@
 
 | Item | Count |
 |---|---:|
-| Published apps | 101 |
+| Published apps | 102 |
 | Categories | 7 |
-| Stable | 100 |
+| Stable | 101 |
 | Maintenance | 1 |
 | Development | 0 |
 | Release candidate | 0 |
-| Fully local processing | 101 |
+| Fully local processing | 102 |
 
 `Fully local processing` means the registry declares `localProcessing=true` and `networkAccess=false` for the application.
 
@@ -60,10 +60,11 @@
 | Test Data Generator | テストデータ生成 | 1.3.4 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/test-data-generator/) · [App](https://ttomohisa.github.io/htmlapps-test-data-generator/) · [Source](https://github.com/ttomohisa/htmlapps-test-data-generator) |
 | Text Inspector | Text Inspector | 1.0.8 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/text-inspector/) · [App](https://ttomohisa.github.io/htmlapps-text-inspector/) · [Source](https://github.com/ttomohisa/htmlapps-text-inspector) |
 
-## Video / 動画 (18)
+## Video / 動画 (19)
 
 | App | 日本語名 | Version | Status | Processing | Runtime | Links |
 |---|---|---:|---|---|---|---|
+| Dual Video Player | 動画を並べて再生 | 1.0.1 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/dual-video-player/) · [App](https://ttomohisa.github.io/htmlapps-dual-video-player/) · [Source](https://github.com/ttomohisa/htmlapps-dual-video-player) |
 | Audio Cutter & Joiner | 音声カット・結合 | 1.1.1 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/audio-cutter-joiner/) · [App](https://ttomohisa.github.io/htmlapps-audio-cutter-joiner/) · [Source](https://github.com/ttomohisa/htmlapps-audio-cutter-joiner) |
 | Local Video Compressor | ローカル動画圧縮 | 1.4.5 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/video-compressor/) · [App](https://ttomohisa.github.io/htmlapps-video-compressor/) · [Source](https://github.com/ttomohisa/htmlapps-video-compressor) |
 | Lossless Video Cutter | Lossless Video Cutter | 1.0.8 | stable | Fully local | WASM | [Browser Kitty](https://browser-kitty.com/tools/lossless-video-cutter/) · [App](https://ttomohisa.github.io/htmlapps-lossless-video-cutter/) · [Source](https://github.com/ttomohisa/htmlapps-lossless-video-cutter) |
