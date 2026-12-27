@@ -4,7 +4,7 @@
 
 [![Browser Kitty](https://img.shields.io/badge/Browser%20Kitty-open-16624F?style=flat-square)](https://browser-kitty.com/)
 [![Repository health](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml/badge.svg)](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml)
-[![Registry version](https://img.shields.io/badge/registry-v1.2.33-16624F?style=flat-square)](VERSION)
+[![Registry version](https://img.shields.io/badge/registry-v1.2.34-16624F?style=flat-square)](VERSION)
 [![GitHub stars](https://img.shields.io/github/stars/ttomohisa/browser-kitty-apps?style=flat-square)](https://github.com/ttomohisa/browser-kitty-apps/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-16624F?style=flat-square)](LICENSE)
 
@@ -148,9 +148,13 @@ After changing registry data:
 | [STATUS.md](STATUS.md) | Human-readable Repository Health snapshot |
 | [CHANGELOG.md](CHANGELOG.md) | Version history |
 
+## v1.2.34
+
+Added [Dual Video Player](https://browser-kitty.com/en/tools/dual-video-player/) to the video category. Line up two clips at the same moment, such as the start of a jump, and compare them side by side or in an overlay. [Release details](CHANGELOG.md#v1234)
+
 ## v1.2.33
 
-Added [Dual Video Player](https://browser-kitty.com/en/tools/dual-video-player/) to the video category. Line up two clips at the same moment, such as the start of a jump, and compare them side by side or in an overlay. [Release details](CHANGELOG.md#v1233)
+[Time Brush v1.1.0](CHANGELOG.md#v1233) lets you compare up to 25 close-ups within a second of the selected time. The new five-second sample shows a cat watching a bus pass by the lake.
 
 ## v1.2.32
 

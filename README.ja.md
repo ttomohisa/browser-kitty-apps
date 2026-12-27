@@ -4,7 +4,7 @@
 
 [![Browser Kitty](https://img.shields.io/badge/Browser%20Kitty-open-16624F?style=flat-square)](https://browser-kitty.com/)
 [![Repository health](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml/badge.svg)](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml)
-[![Registry version](https://img.shields.io/badge/registry-v1.2.33-16624F?style=flat-square)](VERSION)
+[![Registry version](https://img.shields.io/badge/registry-v1.2.34-16624F?style=flat-square)](VERSION)
 [![GitHub stars](https://img.shields.io/github/stars/ttomohisa/browser-kitty-apps?style=flat-square)](https://github.com/ttomohisa/browser-kitty-apps/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-16624F?style=flat-square)](LICENSE)
 
@@ -148,9 +148,13 @@ Registryを変更した場合は次を実行します。
 | [STATUS.md](STATUS.md) | 人間向けRepository Healthスナップショット |
 | [CHANGELOG.md](CHANGELOG.md) | Version履歴 |
 
+## v1.2.34
+
+動画カテゴリに[動画を並べて再生](https://browser-kitty.com/tools/dual-video-player/)を追加しました。2本の動画をジャンプの踏み切りなどでそろえ、並べたり重ねたりして動きを見比べられます。[変更内容](CHANGELOG.md#v1234)
+
 ## v1.2.33
 
-動画カテゴリに[動画を並べて再生](https://browser-kitty.com/tools/dual-video-player/)を追加しました。2本の動画をジャンプの踏み切りなどでそろえ、並べたり重ねたりして動きを見比べられます。[変更内容](CHANGELOG.md#v1233)
+[そこだけ巻き戻し v1.1.0](CHANGELOG.md#v1233) で「前後1秒」を押すと、選んだ範囲を拡大して最大25枚の候補を見比べられます。湖畔の猫がバスを目で追う5秒間のサンプルも再生できます。
 
 ## v1.2.32
 

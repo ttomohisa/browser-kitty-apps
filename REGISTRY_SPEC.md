@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.33 production
+Version: 1.2.34 production
 
 ## Purpose
 
@@ -57,9 +57,13 @@ Not every application must pass through every state. `browserKitty.published` re
 
 
 
-## v1.2.33 catalog addition
+## v1.2.34 catalog addition
 
-[Dual Video Player](CHANGELOG.md#v1233) joins the video category as a stable application. It uses the browser’s built-in video playback and runs offline as a single HTML file. The registry and public export use the existing schema.
+[Dual Video Player](CHANGELOG.md#v1234) joins the video category as a stable application. It uses the browser’s built-in video playback and runs offline as a single HTML file. The registry and public export use the existing schema.
+
+## v1.2.33 verified release sync
+
+The [release list](CHANGELOG.md#v1233) records Time Brush v1.1.0. Publication status, runtime requirements, schema and release channels are unchanged.
 
 ## v1.2.32 verified release sync
 
