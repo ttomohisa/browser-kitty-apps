@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.30
+
+On 2026-12-28 JST, the registry was updated to include Markdown Preview Lab v1.1.4. The other 105 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| Markdown Preview Lab | 1.1.3 | [1.1.4](https://github.com/ttomohisa/htmlapps-markdown-preview-lab/releases/tag/v1.1.4) | From the editor, press Shift+Tab to reach Go to preview, then Enter to move to the preview without changing the draft. Both comparison panes now have distinct names and support keyboard scrolling. Tab alone still inserts two spaces. |
+
 ## v1.2.29
 
 On 2026-12-28 JST, the registry was updated to include Video Speed Changer v1.1.7. The other 105 entries are unchanged.
