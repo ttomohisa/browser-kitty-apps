@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.21
+
+On 2026-12-27 JST, the registry was updated after verifying the Reverse Clip fix for an interrupted offline audio export. The other 104 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| 動画逆再生 | 1.2.2 | [1.2.3](https://github.com/ttomohisa/htmlapps-reverse-clip/releases/tag/v1.2.3) | Keep the completed video and retry interrupted AAC encoding once in the offline edition. |
+
 ## v1.2.20
 
 On 2026-12-27 JST, the registry was updated after verifying the Video Compressor fixes for Windows and Linux WebKit. The other 104 entries are unchanged.
