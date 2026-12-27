@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.33
+
+On 2026-12-28 JST, the registry was updated to include Time Brush v1.1.0. The other 105 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| そこだけ巻き戻し | 1.0.0 | [1.1.0](https://github.com/ttomohisa/htmlapps-time-brush/releases/tag/v1.1.0) | Compare up to 25 nearby frames with a close-up of the selected area. Play the five-second lakeside sample without losing edits. |
+
 ## v1.2.32
 
 On 2026-12-28 JST, the registry was updated to include Video Face Redactor v1.1.3 and Video Speed Changer v1.1.8. The other 104 entries are unchanged.
