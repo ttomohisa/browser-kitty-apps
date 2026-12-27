@@ -1,5 +1,25 @@
 # Changelog
 
+## v1.2.27
+
+On 2026-12-28 JST, the registry was updated to reflect 13 verified releases. The other 93 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| Engineering Calculator | 1.0.8 | [1.0.9](https://github.com/ttomohisa/htmlapps-engineering-calculator/releases/tag/v1.0.9) | Favorites and inputs for different calculators keep changes made in other tabs. Conflicting edits to the same calculator stay in the tab, with a reminder to save a note before reloading. |
+| Handy Convert | 1.1.1 | [1.1.2](https://github.com/ttomohisa/htmlapps-handy-convert/releases/tag/v1.1.2) | World clocks keep additions and removals from other tabs. If the combined list exceeds the limit, a warning lets you retry without silently dropping cities. |
+| QRコードリーダー | 1.0.8 | [1.0.9](https://github.com/ttomohisa/htmlapps-qr-reader/releases/tag/v1.0.9) | Scanning in one tab keeps results from other tabs and no longer brings back deleted entries. Clearing history stops if the list changed during confirmation. |
+| Random Picker | 1.2.4 | [1.2.5](https://github.com/ttomohisa/htmlapps-random-picker/releases/tag/v1.2.5) | Adding a candidate list keeps snapshots saved in other tabs. A conflicting name or an undo based on an older list shows the latest list without overwriting it. |
+| Restock List | 1.1.2 | [1.1.3](https://github.com/ttomohisa/htmlapps-restock-list/releases/tag/v1.1.3) | If another tab changed the list, a warning prevents overwriting those changes and lets you download the current draft as JSON. |
+| Signal Screen | 1.1.3 | [1.1.4](https://github.com/ttomohisa/htmlapps-signal-screen/releases/tag/v1.1.4) | Typing or deleting a signal keeps changes made in other tabs. Removal checks the selected text and color again. You can retry unsaved messages and settings, and a failed editor reset keeps your draft visible. |
+| Task Packing | 1.1.3 | [1.1.4](https://github.com/ttomohisa/htmlapps-task-packing/releases/tag/v1.1.4) | If another tab changed the board, a warning prevents overwriting those changes and lets you download the current draft as JSON. |
+| Web Serial Terminal / シリアル通信ターミナル | 1.2.1 | [1.2.2](https://github.com/ttomohisa/htmlapps-web-serial-terminal/releases/tag/v1.2.2) | Saving keeps macros added in other tabs. If the macro being edited was changed or deleted elsewhere, the editor keeps your input and stops the update. |
+| Wi-Fi共有 | 1.1.7 | [1.1.8](https://github.com/ttomohisa/htmlapps-wifi-share/releases/tag/v1.1.8) | Saving keeps networks added in other tabs. If a selected entry changes before loading, updating or deleting it, the action stops and the list refreshes. |
+| データ変換パイプライン | 1.1.2 | [1.1.3](https://github.com/ttomohisa/htmlapps-data-pipeline-builder/releases/tag/v1.1.3) | Saving a recipe keeps recipes added in another tab. If the selected recipe changes during confirmation, the list refreshes without overwriting or deleting it. |
+| 手書きフォントメーカー | 1.2.1 | [1.2.2](https://github.com/ttomohisa/htmlapps-handwriting-font-maker/releases/tag/v1.2.2) | Autosave and reset no longer overwrite a project saved in another tab. A warning lets you save an editable copy of your work. Unreadable projects are no longer removed automatically. The character list and font preview now have separate, named regions. |
+| 画像処理パイプライン | 1.0.6 | [1.0.7](https://github.com/ttomohisa/htmlapps-image-pipeline-builder/releases/tag/v1.0.7) | New recipes keep entries saved in other tabs. Updates and deletions stop and show the latest list if the selected recipe has changed. |
+| 貸出・返却ボード | 1.1.1 | [1.1.2](https://github.com/ttomohisa/htmlapps-loan-board/releases/tag/v1.1.2) | If another tab changed the board, autosave, restore and reset stop before overwriting it. A warning lets you download a JSON copy of your edits. |
+
 ## v1.2.26
 
 On 2026-12-28 JST, the registry was updated to reflect 7 verified releases. The other 99 entries are unchanged.
