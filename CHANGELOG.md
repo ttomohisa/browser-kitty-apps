@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.20
+
+On 2026-12-27 JST, the registry was updated after verifying the Video Compressor fixes for Windows and Linux WebKit. The other 104 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| 動画圧縮 | 1.4.3 | [1.4.4](https://github.com/ttomohisa/htmlapps-video-compressor/releases/tag/v1.4.4) | Read supported WebM details directly in Linux WebKit. Retry specific early read and compression errors once in Windows and Linux WebKit. |
+
 ## v1.2.19
 
 On 2026-12-27 JST, the registry was updated after verifying the following WebKit video fixes. The other 103 entries are unchanged.
