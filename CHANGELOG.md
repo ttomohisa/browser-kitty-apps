@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.31
+
+On 2026-12-28 JST, the registry was updated to include Markdown Preview Lab v1.1.5. The other 105 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| Markdown Preview Lab | 1.1.4 | [1.1.5](https://github.com/ttomohisa/htmlapps-markdown-preview-lab/releases/tag/v1.1.5) | Fixed a problem that could move a preview back to the top while scrolling with linked panes enabled. |
+
 ## v1.2.30
 
 On 2026-12-28 JST, the registry was updated to include Markdown Preview Lab v1.1.4. The other 105 entries are unchanged.
