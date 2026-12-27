@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.19 production
+Version: 1.2.20 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.20 verified release sync
+
+The [Video Compressor update](CHANGELOG.md#v1220) changes only its release version in the app records. Publication, runtime requirements, schema and release channels are unchanged.
 
 ## v1.2.19 verified release sync
 
