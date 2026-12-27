@@ -2861,6 +2861,36 @@
       }
     },
     {
+      "id": "time-brush",
+      "name": "Time Brush",
+      "nameJa": "そこだけ巻き戻し",
+      "repository": "ttomohisa/htmlapps-time-brush",
+      "repositoryProfile": "standard",
+      "category": "video",
+      "status": "stable",
+      "browserKitty": {
+        "published": true,
+        "slug": "time-brush"
+      },
+      "release": {
+        "version": "1.0.0"
+      },
+      "pages": {
+        "url": "https://ttomohisa.github.io/htmlapps-time-brush/"
+      },
+      "runtime": {
+        "standalone": true,
+        "standalonePath": "dist/index.html",
+        "localProcessing": true,
+        "networkAccess": false,
+        "crossOriginIsolated": false,
+        "requiresWasm": false,
+        "requiresWorker": false,
+        "requiresWebGPU": false,
+        "requiresWebCodecs": false
+      }
+    },
+    {
       "id": "time-study-desk",
       "name": "Time Study Desk",
       "nameJa": "動画作業分析",

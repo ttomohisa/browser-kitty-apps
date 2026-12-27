@@ -2020,6 +2020,28 @@
       }
     },
     {
+      "id": "time-brush",
+      "name": "Time Brush",
+      "nameJa": "そこだけ巻き戻し",
+      "slug": "time-brush",
+      "category": "video",
+      "status": "stable",
+      "version": "1.0.0",
+      "appUrl": "https://ttomohisa.github.io/htmlapps-time-brush/",
+      "repository": "ttomohisa/htmlapps-time-brush",
+      "repositoryUrl": "https://github.com/ttomohisa/htmlapps-time-brush",
+      "runtime": {
+        "localProcessing": true,
+        "networkAccess": false,
+        "standalone": true,
+        "crossOriginIsolated": false,
+        "requiresWasm": false,
+        "requiresWorker": false,
+        "requiresWebGPU": false,
+        "requiresWebCodecs": false
+      }
+    },
+    {
       "id": "time-study-desk",
       "name": "Time Study Desk",
       "nameJa": "動画作業分析",

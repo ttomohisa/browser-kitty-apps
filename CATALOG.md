@@ -8,13 +8,13 @@
 
 | Item | Count |
 |---|---:|
-| Published apps | 100 |
+| Published apps | 101 |
 | Categories | 7 |
-| Stable | 99 |
+| Stable | 100 |
 | Maintenance | 1 |
 | Development | 0 |
 | Release candidate | 0 |
-| Fully local processing | 100 |
+| Fully local processing | 101 |
 
 `Fully local processing` means the registry declares `localProcessing=true` and `networkAccess=false` for the application.
 
@@ -60,7 +60,7 @@
 | Test Data Generator | テストデータ生成 | 1.3.2 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/test-data-generator/) · [App](https://ttomohisa.github.io/htmlapps-test-data-generator/) · [Source](https://github.com/ttomohisa/htmlapps-test-data-generator) |
 | Text Inspector | Text Inspector | 1.0.7 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/text-inspector/) · [App](https://ttomohisa.github.io/htmlapps-text-inspector/) · [Source](https://github.com/ttomohisa/htmlapps-text-inspector) |
 
-## Video / 動画 (17)
+## Video / 動画 (18)
 
 | App | 日本語名 | Version | Status | Processing | Runtime | Links |
 |---|---|---:|---|---|---|---|
@@ -71,6 +71,7 @@
 | One Second Montage | 1秒モンタージュ | 1.4.2 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/one-second-montage/) · [App](https://ttomohisa.github.io/htmlapps-one-second-montage/) · [Source](https://github.com/ttomohisa/htmlapps-one-second-montage) |
 | Passage Counter | 通過カウンター | 1.3.4 | stable | Fully local | WASM | [Browser Kitty](https://browser-kitty.com/tools/passage-counter/) · [App](https://ttomohisa.github.io/htmlapps-passage-counter/) · [Source](https://github.com/ttomohisa/htmlapps-passage-counter) |
 | Practice Mirror | Practice Mirror | 1.2.1 | stable | Fully local | WebCodecs | [Browser Kitty](https://browser-kitty.com/tools/practice-mirror/) · [App](https://ttomohisa.github.io/htmlapps-practice-mirror/) · [Source](https://github.com/ttomohisa/htmlapps-practice-mirror) |
+| Time Brush | そこだけ巻き戻し | 1.0.0 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/time-brush/) · [App](https://ttomohisa.github.io/htmlapps-time-brush/) · [Source](https://github.com/ttomohisa/htmlapps-time-brush) |
 | Time Study Desk | 動画作業分析 | 1.0.3 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/time-study-desk/) · [App](https://ttomohisa.github.io/htmlapps-time-study-desk/) · [Source](https://github.com/ttomohisa/htmlapps-time-study-desk) |
 | Video Audio Extractor | 動画から音声抽出 | 1.2.2 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/video-audio-extractor/) · [App](https://ttomohisa.github.io/htmlapps-video-audio-extractor/) · [Source](https://github.com/ttomohisa/htmlapps-video-audio-extractor) |
 | Video Contact Sheet | Video Contact Sheet | 1.1.1 | stable | Fully local | WASM | [Browser Kitty](https://browser-kitty.com/tools/video-contact-sheet/) · [App](https://ttomohisa.github.io/htmlapps-video-contact-sheet/) · [Source](https://github.com/ttomohisa/htmlapps-video-contact-sheet) |

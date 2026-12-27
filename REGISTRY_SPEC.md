@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.21 production
+Version: 1.2.22 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.22 catalog addition
+
+[Time Brush](CHANGELOG.md#v1222) joins the video category as a stable application. The registry and public export use the existing schema. The app can use frame timestamps when available and does not require WebCodecs.
 
 ## v1.2.21 verified release sync
 
