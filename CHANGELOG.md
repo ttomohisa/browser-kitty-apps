@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.28
+
+On 2026-12-28 JST, the registry was updated to include Markdown Preview Lab v1.1.3. The other 105 entries are unchanged.
+
+| App | Previous | Release | Change |
+| --- | --- | --- | --- |
+| Markdown Preview Lab | 1.1.2 | [1.1.3](https://github.com/ttomohisa/htmlapps-markdown-preview-lab/releases/tag/v1.1.3) | The main and expanded editors now render a multiline edit once when the browser sends repeated notifications for the same text. Changes to text or style still update the preview immediately. Autosave works as before. |
+
 ## v1.2.27
 
 On 2026-12-28 JST, the registry was updated to reflect 13 verified releases. The other 93 entries are unchanged.
