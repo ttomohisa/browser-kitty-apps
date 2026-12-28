@@ -2231,6 +2231,36 @@
       }
     },
     {
+      "id": "quiz-buzzer",
+      "name": "Quiz Buzzer",
+      "nameJa": "早押しボタン",
+      "repository": "ttomohisa/htmlapps-quiz-buzzer",
+      "repositoryProfile": "standard",
+      "category": "utility",
+      "status": "stable",
+      "browserKitty": {
+        "published": true,
+        "slug": "quiz-buzzer"
+      },
+      "release": {
+        "version": "1.1.2"
+      },
+      "pages": {
+        "url": "https://ttomohisa.github.io/htmlapps-quiz-buzzer/"
+      },
+      "runtime": {
+        "standalone": true,
+        "standalonePath": "dist/index.html",
+        "localProcessing": true,
+        "networkAccess": false,
+        "crossOriginIsolated": false,
+        "requiresWasm": false,
+        "requiresWorker": false,
+        "requiresWebGPU": false,
+        "requiresWebCodecs": false
+      }
+    },
+    {
       "id": "random-picker",
       "name": "Random Picker",
       "nameJa": "ランダムピッカー",

@@ -4,7 +4,7 @@
 
 [![Browser Kitty](https://img.shields.io/badge/Browser%20Kitty-open-16624F?style=flat-square)](https://browser-kitty.com/)
 [![Repository health](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml/badge.svg)](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml)
-[![Registry version](https://img.shields.io/badge/registry-v1.2.35-16624F?style=flat-square)](VERSION)
+[![Registry version](https://img.shields.io/badge/registry-v1.2.36-16624F?style=flat-square)](VERSION)
 [![GitHub stars](https://img.shields.io/github/stars/ttomohisa/browser-kitty-apps?style=flat-square)](https://github.com/ttomohisa/browser-kitty-apps/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-16624F?style=flat-square)](LICENSE)
 
@@ -43,7 +43,7 @@ The source of truth for application code is each individual app repository. This
 - consolidated health reports
 - release-readiness checks
 
-The registry contains **107 applications**. Browser Kitty lists **102 across 7 categories**, including 101 stable applications and one in maintenance. The other five remain unlisted. Each app documents its tested scope and limitations.
+The registry contains **108 applications**. Browser Kitty lists **103 across 7 categories**, including 102 stable applications and one in maintenance. The other five remain unlisted. Each app documents its tested scope and limitations.
 
 ```text
 browser-kitty.com
@@ -147,6 +147,10 @@ After changing registry data:
 | [CATALOG.md](CATALOG.md) | Human-readable application catalog |
 | [STATUS.md](STATUS.md) | Human-readable Repository Health snapshot |
 | [CHANGELOG.md](CHANGELOG.md) | Version history |
+
+## v1.2.36
+
+[Quiz Buzzer](https://browser-kitty.com/en/tools/quiz-buzzer/) shows who buzzed first and keeps score. Share one device with two to four players, or host a quiz for up to eight players on the same Wi-Fi. [Release details](CHANGELOG.md#v1236)
 
 ## v1.2.35
 
