@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.34 production
+Version: 1.2.35 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.35 verified release sync
+
+The [release list](CHANGELOG.md#v1235) records the verified Data, Image and PDF Pipeline Builder versions. This update changes three version numbers and leaves the schema, runtime requirements and publication settings unchanged.
 
 ## v1.2.34 catalog addition
 

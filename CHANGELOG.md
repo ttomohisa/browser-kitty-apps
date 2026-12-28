@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.2.35
+
+The three pipeline editors now focus the connector you tap, so you can press Esc immediately to cancel. The other 104 registry entries are unchanged.
+
+| App | Previous | Release | Published (JST) |
+| --- | --- | --- | --- |
+| Data Pipeline Builder | 1.1.3 | [1.1.4](https://github.com/ttomohisa/htmlapps-data-pipeline-builder/releases/tag/v1.1.4) | 2026-12-28 |
+| Image Pipeline Builder | 1.0.7 | [1.0.8](https://github.com/ttomohisa/htmlapps-image-pipeline-builder/releases/tag/v1.0.8) | 2026-12-28 |
+| PDF Pipeline Builder | 1.1.9 | [1.1.10](https://github.com/ttomohisa/htmlapps-pdf-pipeline-builder/releases/tag/v1.1.10) | 2026-12-28 |
+
 ## v1.2.34
 
 Added [Dual Video Player (動画を並べて再生)](https://browser-kitty.com/tools/dual-video-player/) to the video category on 2026-12-28 JST. [Version 1.0.1](https://github.com/ttomohisa/htmlapps-dual-video-player/releases/tag/v1.0.1) plays two local videos together. Its offline HTML includes a kickflip and an ollie with slow-motion replays of the footwork.
