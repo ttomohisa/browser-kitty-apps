@@ -8,13 +8,13 @@
 
 | Item | Count |
 |---|---:|
-| Published apps | 102 |
+| Published apps | 103 |
 | Categories | 7 |
-| Stable | 101 |
+| Stable | 102 |
 | Maintenance | 1 |
 | Development | 0 |
 | Release candidate | 0 |
-| Fully local processing | 102 |
+| Fully local processing | 103 |
 
 `Fully local processing` means the registry declares `localProcessing=true` and `networkAccess=false` for the application.
 
@@ -113,7 +113,7 @@
 | Smart Image Sorter | Smart Image Sorter | 1.2.1 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/smart-image-sorter/) · [App](https://ttomohisa.github.io/htmlapps-smart-image-sorter/) · [Source](https://github.com/ttomohisa/htmlapps-smart-image-sorter) |
 | Best Shot Picker | ベストショット選び | 1.1.1 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/best-shot-picker/) · [App](https://ttomohisa.github.io/htmlapps-best-shot-picker/) · [Source](https://github.com/ttomohisa/htmlapps-best-shot-picker) |
 
-## Utility / 便利ツール (37)
+## Utility / 便利ツール (38)
 
 | App | 日本語名 | Version | Status | Processing | Runtime | Links |
 |---|---|---:|---|---|---|---|
@@ -141,6 +141,7 @@
 | Pop-up Face Check-in | Pop-up Face Check-in | 1.2.2 | stable | Fully local | WASM | [Browser Kitty](https://browser-kitty.com/tools/popup-face-check-in/) · [App](https://ttomohisa.github.io/htmlapps-popup-face-check-in/) · [Source](https://github.com/ttomohisa/htmlapps-popup-face-check-in) |
 | QR Reader | QRコードリーダー | 1.0.9 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/qr-reader/) · [App](https://ttomohisa.github.io/htmlapps-qr-reader/) · [Source](https://github.com/ttomohisa/htmlapps-qr-reader) |
 | Queue Board | 呼び出し番号 | 1.1.0 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/queue-board/) · [App](https://ttomohisa.github.io/htmlapps-queue-board/) · [Source](https://github.com/ttomohisa/htmlapps-queue-board) |
+| Quiz Buzzer | 早押しボタン | 1.1.2 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/quiz-buzzer/) · [App](https://ttomohisa.github.io/htmlapps-quiz-buzzer/) · [Source](https://github.com/ttomohisa/htmlapps-quiz-buzzer) |
 | Random Picker | ランダムピッカー | 1.2.5 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/random-picker/) · [App](https://ttomohisa.github.io/htmlapps-random-picker/) · [Source](https://github.com/ttomohisa/htmlapps-random-picker) |
 | Restock List | Restock List | 1.1.3 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/restock-list/) · [App](https://ttomohisa.github.io/htmlapps-restock-list/) · [Source](https://github.com/ttomohisa/htmlapps-restock-list) |
 | Reveal Sheet | めくる暗記シート | 1.2.3 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/reveal-sheet/) · [App](https://ttomohisa.github.io/htmlapps-reveal-sheet/) · [Source](https://github.com/ttomohisa/htmlapps-reveal-sheet) |

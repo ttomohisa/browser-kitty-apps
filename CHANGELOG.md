@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2.36
+
+Added [Quiz Buzzer (早押しボタン)](https://browser-kitty.com/tools/quiz-buzzer/) to the utility category on 2026-12-29 JST. [Version 1.1.2](https://github.com/ttomohisa/htmlapps-quiz-buzzer/releases/tag/v1.1.2) supports two to four players on one device or up to eight players connected to a host over local Wi-Fi. In network play, the host ranks buzzes by arrival time, so network delays can affect the order.
+
+The registry now tracks 108 applications, including 103 listed on Browser Kitty. The other 107 app records are unchanged.
+
 ## v1.2.35
 
 The three pipeline editors now focus the connector you tap, so you can press Esc immediately to cancel. The other 104 registry entries are unchanged.

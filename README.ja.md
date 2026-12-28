@@ -4,7 +4,7 @@
 
 [![Browser Kitty](https://img.shields.io/badge/Browser%20Kitty-open-16624F?style=flat-square)](https://browser-kitty.com/)
 [![Repository health](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml/badge.svg)](https://github.com/ttomohisa/browser-kitty-apps/actions/workflows/repository-health.yml)
-[![Registry version](https://img.shields.io/badge/registry-v1.2.35-16624F?style=flat-square)](VERSION)
+[![Registry version](https://img.shields.io/badge/registry-v1.2.36-16624F?style=flat-square)](VERSION)
 [![GitHub stars](https://img.shields.io/github/stars/ttomohisa/browser-kitty-apps?style=flat-square)](https://github.com/ttomohisa/browser-kitty-apps/stargazers)
 [![License: MIT](https://img.shields.io/badge/license-MIT-16624F?style=flat-square)](LICENSE)
 
@@ -43,7 +43,7 @@ Browser Kittyが役に立った場合、このRepositoryにStarを付けても�
 - Repository Health Report
 - Release Readiness Check
 
-現在の登録数は **107アプリ** です。Browser Kittyに掲載している **7カテゴリ・102アプリ** のうち、101件が安定版、1件が保守中です。未掲載の5件は従来どおり台帳で管理しています。各アプリの説明には動作確認の範囲と制限を記載しています。
+現在の登録数は **108アプリ** です。Browser Kittyに掲載している **7カテゴリ・103アプリ** のうち、102件が安定版、1件が保守中です。未掲載の5件は従来どおり台帳で管理しています。各アプリの説明には動作確認の範囲と制限を記載しています。
 
 ```text
 browser-kitty.com
@@ -147,6 +147,10 @@ Registryを変更した場合は次を実行します。
 | [CATALOG.md](CATALOG.md) | 人間向けアプリ一覧 |
 | [STATUS.md](STATUS.md) | 人間向けRepository Healthスナップショット |
 | [CHANGELOG.md](CHANGELOG.md) | Version履歴 |
+
+## v1.2.36
+
+[早押しボタン](https://browser-kitty.com/tools/quiz-buzzer/)を追加しました。1台で2〜4人が対戦でき、同じWi-Fiを使えば司会者の端末に最大8人が参加できます。最初に押した人を表示し、司会者が正解・不正解を判定すると得点を記録します。[変更内容](CHANGELOG.md#v1236)
 
 ## v1.2.35
 

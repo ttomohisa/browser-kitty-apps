@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.35 production
+Version: 1.2.36 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.36 catalog addition
+
+[Quiz Buzzer](CHANGELOG.md#v1236) joins the utility category as a stable application. The standalone HTML supports offline play on one device. Optional multiplayer uses direct WebRTC connections on the same local network. The registry and public export use the existing schema.
 
 ## v1.2.35 verified release sync
 
