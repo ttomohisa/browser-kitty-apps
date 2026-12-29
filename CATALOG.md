@@ -64,7 +64,7 @@
 
 | App | 日本語名 | Version | Status | Processing | Runtime | Links |
 |---|---|---:|---|---|---|---|
-| Dual Video Player | 動画を並べて再生 | 1.0.1 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/dual-video-player/) · [App](https://ttomohisa.github.io/htmlapps-dual-video-player/) · [Source](https://github.com/ttomohisa/htmlapps-dual-video-player) |
+| Dual Video Player | 動画を並べて再生 | 1.0.2 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/dual-video-player/) · [App](https://ttomohisa.github.io/htmlapps-dual-video-player/) · [Source](https://github.com/ttomohisa/htmlapps-dual-video-player) |
 | Spotlight Video | Spotlight Video | 1.0.0 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/spotlight-video/) · [App](https://ttomohisa.github.io/htmlapps-spotlight-video/) · [Source](https://github.com/ttomohisa/htmlapps-spotlight-video) |
 | Audio Cutter & Joiner | 音声カット・結合 | 1.1.1 | stable | Fully local | — | [Browser Kitty](https://browser-kitty.com/tools/audio-cutter-joiner/) · [App](https://ttomohisa.github.io/htmlapps-audio-cutter-joiner/) · [Source](https://github.com/ttomohisa/htmlapps-audio-cutter-joiner) |
 | Local Video Compressor | ローカル動画圧縮 | 1.4.5 | stable | Fully local | WASM · Worker | [Browser Kitty](https://browser-kitty.com/tools/video-compressor/) · [App](https://ttomohisa.github.io/htmlapps-video-compressor/) · [Source](https://github.com/ttomohisa/htmlapps-video-compressor) |

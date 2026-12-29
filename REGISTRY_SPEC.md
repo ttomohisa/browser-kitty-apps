@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.37 production
+Version: 1.2.38 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.38 verified release sync
+
+This update records [Dual Video Player v1.0.2](CHANGELOG.md#v1238). The only registry data change is the release version. The schema, runtime requirements and publication settings are unchanged.
 
 ## v1.2.37 catalog addition
 
