@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.2.37
+
+Added [Spotlight Video](https://browser-kitty.com/tools/spotlight-video/) to the video category on 2026-12-29 JST. [Version 1.0.0](https://github.com/ttomohisa/htmlapps-spotlight-video/releases/tag/v1.0.0) tracks a person in a single recording. Export the close-up alone or alongside the full scene in an MP4. The offline HTML includes the tracking models and an eight-second dance sample.
+
+The registry now tracks 109 applications, including 104 listed on Browser Kitty. The other 108 app records are unchanged.
+
 ## v1.2.36
 
 Added [Quiz Buzzer (早押しボタン)](https://browser-kitty.com/tools/quiz-buzzer/) to the utility category on 2026-12-29 JST. [Version 1.1.2](https://github.com/ttomohisa/htmlapps-quiz-buzzer/releases/tag/v1.1.2) supports two to four players on one device or up to eight players connected to a host over local Wi-Fi. In network play, the host ranks buzzes by arrival time, so network delays can affect the order.

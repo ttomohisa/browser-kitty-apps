@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.36 production
+Version: 1.2.37 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.37 catalog addition
+
+[Spotlight Video](CHANGELOG.md#v1237) joins the video category as a stable application. Automatic person tracking uses WebAssembly and a worker. Browsers without WebCodecs can use native playback and the bundled H.264 encoder. The registry and public export schemas are unchanged.
 
 ## v1.2.36 catalog addition
 
