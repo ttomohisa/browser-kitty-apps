@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.2.38
+
+Dual Video Player now checks replacement files before changing either video. An unreadable file leaves the original comparison paused at the same positions. The other 108 registry entries are unchanged.
+
+| App | Previous | Release | Published (JST) |
+| --- | --- | --- | --- |
+| Dual Video Player | 1.0.1 | [1.0.2](https://github.com/ttomohisa/htmlapps-dual-video-player/releases/tag/v1.0.2) | 2026-12-29 |
+
 ## v1.2.37
 
 Added [Spotlight Video](https://browser-kitty.com/tools/spotlight-video/) to the video category on 2026-12-29 JST. [Version 1.0.0](https://github.com/ttomohisa/htmlapps-spotlight-video/releases/tag/v1.0.0) tracks a person in a single recording. Export the close-up alone or alongside the full scene in an MP4. The offline HTML includes the tracking models and an eight-second dance sample.
