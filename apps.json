@@ -393,6 +393,36 @@
       }
     },
     {
+      "id": "spotlight-video",
+      "name": "Spotlight Video",
+      "nameJa": "Spotlight Video",
+      "repository": "ttomohisa/htmlapps-spotlight-video",
+      "repositoryProfile": "standard",
+      "category": "video",
+      "status": "stable",
+      "browserKitty": {
+        "published": true,
+        "slug": "spotlight-video"
+      },
+      "release": {
+        "version": "1.0.0"
+      },
+      "pages": {
+        "url": "https://ttomohisa.github.io/htmlapps-spotlight-video/"
+      },
+      "runtime": {
+        "standalone": true,
+        "standalonePath": "dist/index.html",
+        "localProcessing": true,
+        "networkAccess": false,
+        "crossOriginIsolated": false,
+        "requiresWasm": true,
+        "requiresWorker": true,
+        "requiresWebGPU": false,
+        "requiresWebCodecs": false
+      }
+    },
+    {
       "id": "sqlite-explorer",
       "name": "SQLite Explorer",
       "nameJa": "SQLite Explorer",
