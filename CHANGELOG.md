@@ -1,5 +1,35 @@
 # Changelog
 
+## v1.2.39
+
+23 app releases published from December 30 through January 1 (JST) are now recorded below. PDF Organizer keeps excluded page content out of exports. Video Face Redactor adds the option to run detection on every frame, and Voice Cleaner fixes clipped waveform edges.
+
+| App | Previous | Release | Published (JST) |
+| --- | --- | --- | --- |
+| PDF Organizer | 1.15.3 | [1.15.5](https://github.com/ttomohisa/html-pdf-organizer/releases/tag/v1.15.5) | 2026-12-30 |
+| Face Redactor | 1.2.2 | [1.2.3](https://github.com/ttomohisa/htmlapps-face-redactor/releases/tag/v1.2.3) | 2026-12-31 |
+| Local Video Compressor | 1.4.5 | [1.4.6](https://github.com/ttomohisa/htmlapps-video-compressor/releases/tag/v1.4.6) | 2026-12-31 |
+| OneFile Album | 1.1.3 | [1.1.4](https://github.com/ttomohisa/htmlapps-onefile-album/releases/tag/v1.1.4) | 2026-12-31 |
+| Pass-the-Phone Vote | 1.0.7 | [1.0.8](https://github.com/ttomohisa/htmlapps-pass-the-phone-vote/releases/tag/v1.0.8) | 2026-12-31 |
+| Video Audio Extractor | 1.2.2 | [1.2.3](https://github.com/ttomohisa/htmlapps-video-audio-extractor/releases/tag/v1.2.3) | 2026-12-31 |
+| Video Face Redactor | 1.1.3 | [1.2.0](https://github.com/ttomohisa/htmlapps-video-face-redactor/releases/tag/v1.2.0) | 2026-12-31 |
+| Video to GIF / WebP | 1.0.7 | [1.0.8](https://github.com/ttomohisa/htmlapps-video-to-gif-webp/releases/tag/v1.0.8) | 2026-12-31 |
+| FFmpeg Filter Builder | 1.2.6 | [1.2.7](https://github.com/ttomohisa/htmlapps-ffmpeg-filter-builder/releases/tag/v1.2.7) | 2027-01-01 |
+| File in Image | 1.0.7 | [1.0.8](https://github.com/ttomohisa/htmlapps-file-in-image/releases/tag/v1.0.8) | 2027-01-01 |
+| Image Compressor & Converter | 1.2.1 | [1.2.2](https://github.com/ttomohisa/htmlapps-image-compressor-converter/releases/tag/v1.2.2) | 2027-01-01 |
+| Label Sheet Maker | 1.3.4 | [1.3.5](https://github.com/ttomohisa/htmlapps-label-sheet-maker/releases/tag/v1.3.5) | 2027-01-01 |
+| Large Print Tiler | 1.0.7 | [1.0.8](https://github.com/ttomohisa/htmlapps-large-print-tiler/releases/tag/v1.0.8) | 2027-01-01 |
+| Max Text Print | 1.2.4 | [1.2.5](https://github.com/ttomohisa/htmlapps-max-text-print/releases/tag/v1.2.5) | 2027-01-01 |
+| Office Privacy Inspector | 1.2.2 | [1.2.3](https://github.com/ttomohisa/htmlapps-office-privacy-inspector/releases/tag/v1.2.3) | 2027-01-01 |
+| PDF Compare | 1.1.3 | [1.1.4](https://github.com/ttomohisa/htmlapps-pdf-compare/releases/tag/v1.1.4) | 2027-01-01 |
+| PDF Fill & Sign | 1.1.2 | [1.1.4](https://github.com/ttomohisa/htmlapps-pdf-fill-sign/releases/tag/v1.1.4) | 2027-01-01 |
+| Photo Collage | 1.1.5 | [1.1.6](https://github.com/ttomohisa/htmlapps-photo-collage/releases/tag/v1.1.6) | 2027-01-01 |
+| Photo Privacy Inspector | 1.1.4 | [1.1.5](https://github.com/ttomohisa/htmlapps-photo-privacy-inspector/releases/tag/v1.1.5) | 2027-01-01 |
+| PPTX Diff | 1.1.1 | [1.1.2](https://github.com/ttomohisa/htmlapps-pptx-diff/releases/tag/v1.1.2) | 2027-01-01 |
+| PPTX Version Control | 1.3.2 | [1.3.3](https://github.com/ttomohisa/htmlapps-pptx-version-control/releases/tag/v1.3.3) | 2027-01-01 |
+| Same Spot Diff | 1.1.3 | [1.1.4](https://github.com/ttomohisa/htmlapps-same-spot-diff/releases/tag/v1.1.4) | 2027-01-01 |
+| Voice Cleaner | 1.0.5 | [1.0.6](https://github.com/ttomohisa/htmlapps-voice-cleaner/releases/tag/v1.0.6) | 2027-01-01 |
+
 ## v1.2.38
 
 Dual Video Player now checks replacement files before changing either video. An unreadable file leaves the original comparison paused at the same positions. The other 108 registry entries are unchanged.

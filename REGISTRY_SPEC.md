@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.38 production
+Version: 1.2.39 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.39 verified release sync
+
+The registered release versions of [23 applications](CHANGELOG.md#v1239) changed. The remaining 86 records are unchanged. The registry still contains 109 applications, of which 104 are published. No schema, runtime or publication settings changed.
 
 ## v1.2.38 verified release sync
 
