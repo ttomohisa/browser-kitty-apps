@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.2.40
+
+Video Contact Sheet v1.1.2, published January 2 (JST), fixes extraction in some MPEG-TS and WebM recordings and preserves mirrored video orientation. The saved HTML can retry small local files when the browser cannot read them in its worker.
+
+| App | Previous | Release | Published (JST) |
+| --- | --- | --- | --- |
+| Video Contact Sheet | 1.1.1 | [1.1.2](https://github.com/ttomohisa/htmlapps-video-contact-sheet/releases/tag/v1.1.2) | 2027-01-02 |
+
+The release tag and GitHub Pages build were verified against the child merge commit `d307d1d82ead362dae0bcbc0c5c8865fa97acd9c`. The registry, public export and catalog record the child release; Browser Kitty website deployment is separate. No other app record, schema, runtime or publication setting changed.
+
 ## v1.2.39
 
 23 app releases published from December 30 through January 1 (JST) are now recorded below. PDF Organizer keeps excluded page content out of exports. Video Face Redactor adds the option to run detection on every frame, and Voice Cleaner fixes clipped waveform edges.
