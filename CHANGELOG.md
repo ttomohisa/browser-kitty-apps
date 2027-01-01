@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.2.41
+
+Video Contact Sheet v1.1.4 completes the January 2 (JST) update. The v1.1.3 follow-up added exact source-revision metadata to the official HTML; v1.1.4 fixes the Pages artifact transfer so the website and downloadable release contain the same verified build.
+
+| App | Previous | Release | Published (JST) |
+| --- | --- | --- | --- |
+| Video Contact Sheet | 1.1.2 | [1.1.4](https://github.com/ttomohisa/htmlapps-video-contact-sheet/releases/tag/v1.1.4) | 2027-01-02 |
+
+The release tag and normal/compact GitHub Pages files were verified against the child merge commit `afd86107e5c4952f55a11c12d851a0b02c636951`. The registry, public export and catalog record the child release; Browser Kitty website deployment is separate. No other app record, schema, runtime or publication setting changed.
+
 ## v1.2.40
 
 Video Contact Sheet v1.1.2, published January 2 (JST), fixes extraction in some MPEG-TS and WebM recordings and preserves mirrored video orientation. The saved HTML can retry small local files when the browser cannot read them in its worker.
