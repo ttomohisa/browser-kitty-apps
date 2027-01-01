@@ -1,6 +1,6 @@
 # Browser Kitty Apps Registry Specification
 
-Version: 1.2.39 production
+Version: 1.2.40 production
 
 ## Purpose
 
@@ -56,6 +56,10 @@ Not every application must pass through every state. `browserKitty.published` re
 - v1.0.0 — Production Registry (implemented)
 
 
+
+## v1.2.40 verified release sync
+
+This update records [Video Contact Sheet v1.1.2](CHANGELOG.md#v1240). The only registry data change is the release version. The registry still contains 109 applications, of which 104 are published. The schema, runtime requirements and publication settings are unchanged.
 
 ## v1.2.39 verified release sync
 
